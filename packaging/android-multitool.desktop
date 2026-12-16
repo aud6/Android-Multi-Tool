@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Multi Tool
+Comment=Android toolbox: apps, screen mirror, specs, flashing, Odin, Heimdall
+Comment[fr]=Boîte à outils Android : applications, miroir d'écran, fiche technique, flashage, Odin, Heimdall
+Comment[ru]=Набор инструментов Android: приложения, зеркало экрана, характеристики, прошивка, Odin, Heimdall
+Exec=multitool
+Icon=android-multitool
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+StartupWMClass=android-multitool

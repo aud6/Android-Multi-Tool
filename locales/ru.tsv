@@ -1,0 +1,996 @@
+\nPIT enregistré : {}	\nPIT сохранён: {}
+\n… ({rest} caractères tronqués)	\n… (усечено символов: {rest})
+ (code {c})	 (код {c})
+ ({} % de la conception)	 ({} % от проектной)
+(aucune sortie)	(нет вывода)
+1. Éteignez complètement le téléphone.	1. Полностью выключите телефон.
+2. Maintenez Volume Bas + Marche/Arrêt, puis confirmez avec Volume Haut (ou branchez le câble USB en maintenant Volume Bas).	2. Удерживайте Volume Down + Питание, затем подтвердите Volume Up (или подключите кабель USB, удерживая Volume Down).
+3. Branchez le câble USB au PC et attendez la détection du port série (/dev/ttyACM*).	3. Подключите кабель USB к ПК и дождитесь обнаружения последовательного порта (/dev/ttyACM*).
+3. Branchez le câble USB au PC et attendez la détection.	3. Подключите кабель USB к ПК и дождитесь обнаружения.
+32 bits · {abi}	32 бита · {abi}
+64 bits · {abi}	64 бита · {abi}
+ABIs prises en charge	Поддерживаемые ABI
+ABSENT	ОТСУТСТВУЕТ
+AC powered	Питание от сети
+AIRPLANE	АВИАРЕЖИМ
+APPAREIL SÉLECTIONNÉ	ВЫБРАННОЕ УСТРОЙСТВО
+APPAREILS	УСТРОЙСТВА
+Abonnements SIM	SIM-подписки
+Absent	Отсутствует
+Absente	Отсутствует
+Acceptez la demande « Autoriser le débogage USB » sur le téléphone ou rebranchez le câble.	Примите запрос «Разрешить отладку USB» на телефоне или переподключите кабель.
+Acceptez la demande « Autoriser le débogage USB » sur le téléphone.	Примите запрос «Разрешить отладку USB» на телефоне.
+Accueil	Главная
+Accès radio	Доступ к радио
+Accès refusé	Доступ запрещён
+Accélération linéaire	Линейное ускорение
+Accéléromètre	Акселерометр
+Actif (Enforcing)	Активен (Enforcing)
+Action	Действие
+Action Heimdall	Действие Heimdall
+Action et partition	Действие и раздел
+Actions	Действия
+Activité	Активность
+Activé	Включено
+Activé ({})	Включено ({})
+Activée	Включено
+Actualiser	Обновить
+Actualiser la détection	Обновить поиск
+Actualiser la liste	Обновить список
+Actualiser la liste des applications	Обновить список приложений
+Actualiser le diagnostic	Обновить диагностику
+Actualiser le dossier	Обновить папку
+Affiche la version et les informations de Heimdall. Aucun appareil n'est modifié.	Показывает версию и сведения Heimdall. Устройство не изменяется.
+Afficher la version et les informations de Heimdall.	Показать версию и сведения Heimdall.
+Afficher les informations	Показать сведения
+Afficher les partitions du téléphone ou d'un fichier PIT.	Показать разделы телефона или файл PIT.
+Affichez et contrôlez le téléphone sur le PC avec scrcpy.	Просматривайте телефон и управляйте им на ПК с помощью scrcpy.
+Affichez l'écran du téléphone dans une fenêtre sur le PC et contrôlez-le à la souris et au clavier.	Отображайте экран телефона в окне на ПК и управляйте им мышью и клавиатурой.
+Ajoutez au moins un fichier BL, AP, CP, CSC ou USERDATA.	Добавьте хотя бы один файл BL, AP, CP, CSC или USERDATA.
+Alimentation	Питание
+Always-on display	Экран Always-on
+Analyse de l'image en cours	Анализ образа
+Analyse de l'image…	Анализ образа…
+Angle de charnière	Угол шарнира
+Annuler	Отмена
+Appareil	Устройство
+Appareil : {t}	Устройство: {t}
+Appareil : {} ({})	Устройство: {} ({})
+Appareil détecté	Устройство обнаружено
+Appareil hors ligne : rebranchez le câble USB.	Устройство не в сети: переподключите кабель USB.
+Appareil indisponible pour le moment.	Устройство сейчас недоступно.
+Appareil photo	Камера
+Appels	Звонки
+Application système	Системное приложение
+Application système : la désinstallation n'est pas proposée.	Системное приложение: удаление недоступно.
+Application utilisateur	Пользовательское приложение
+Applications	Приложения
+Architecture	Архитектура
+Arrière	Задняя
+Arrêt demandé…	Запрошена остановка…
+Arrêter	Остановить
+Arrêter le miroir	Остановить зеркало
+Arrêté	Остановлено
+Attente du téléphone (jusqu'à 3 min)…	Ожидание телефона (до 3 мин)…
+Aucun appareil	Нет устройств
+Aucun appareil connecté	Нет подключённых устройств
+Aucun appareil connecté : actions indisponibles.	Нет подключённого устройства: действия недоступны.
+Aucun appareil connecté : branchez un téléphone pour installer.	Нет подключённого устройства: подключите телефон для установки.
+Aucun appareil connecté.	Нет подключённого устройства.
+Aucun appareil connecté. Branchez un téléphone pour gérer ses applications.	Нет подключённого устройства. Подключите телефон, чтобы управлять приложениями.
+Aucun appareil n'est détecté en mode Download par Heimdall. Si le téléphone est déjà en mode Download et reste absent après actualisation, il n'est pas supporté par Heimdall (ou les droits USB Samsung manquent).	Heimdall не обнаруживает устройство в режиме Download. Если телефон уже в режиме Download и не появляется после обновления, он не поддерживается Heimdall (или не хватает прав доступа к USB Samsung).
+Aucun archive TAR sélectionnée. Cocher un slot BL/AP/CP/CSC/USERDATA avec un fichier .tar, .tar.md5 ou .md5 pour choisir les membres à écrire.	Архив TAR не выбран. Отметьте слот BL/AP/CP/CSC/USERDATA с файлом .tar, .tar.md5 или .md5, чтобы выбрать элементы для записи.
+Aucun capteur détecté.	Датчики не обнаружены.
+Aucun dossier ni fichier .apk dans ce dossier.	В этой папке нет папок и файлов .apk.
+Aucun dossier ni fichier .img dans ce dossier.	В этой папке нет папок и файлов .img.
+Aucun dossier ni fichier Odin (.tar.md5, .tar, .md5, .img, .bin, .lz4, .pit) dans ce dossier.	В этой папке нет папок и файлов Odin (.tar.md5, .tar, .md5, .img, .bin, .lz4, .pit).
+Aucun dossier, fichier .img ou .pit dans ce dossier.	В этой папке нет папок, файлов .img или .pit.
+Aucun membre TAR sélectionné pour {}.	Не выбрано ни одного элемента TAR для {}.
+Aucun port	Нет порта
+Aucun port /dev/ttyACM* ou /dev/ttyUSB* n'est présent. Si le téléphone est en mode Download et reste absent après actualisation, vérifiez le pilote cdc_acm et les droits d'accès au port série.	Порт /dev/ttyACM* или /dev/ttyUSB* отсутствует. Если телефон в режиме Download и не появляется после обновления, проверьте драйвер cdc_acm и права доступа к последовательному порту.
+Aucun port Odin sélectionné.	Порт Odin не выбран.
+Aucun redémarrage demandé	Перезагрузка не запрошена
+Aucun téléphone connecté	Нет подключённого телефона
+Aucun téléphone connecté : branchez un appareil pour lancer le miroir.	Нет подключённого телефона: подключите устройство для запуска зеркала.
+Aucun téléphone connecté : branchez un appareil pour lire sa fiche technique.	Нет подключённого телефона: подключите устройство для просмотра характеристик.
+Aucun téléphone connecté. Branchez-le en USB avec le débogage USB activé.	Нет подключённого телефона. Подключите его по USB с включённой отладкой USB.
+Aucun téléphone détecté. Branchez un appareil en USB avec le débogage USB activé.	Телефоны не обнаружены. Подключите устройство по USB с включённой отладкой USB.
+Aucun téléphone sélectionné	Телефон не выбран
+Aucune	Нет
+Aucune activité pour le moment.	Пока нет активности.
+Aucune application ne correspond à la recherche.	Нет приложений, соответствующих поиску.
+Aucune application sélectionnée	Приложение не выбрано
+Aucune application trouvée.	Приложения не найдены.
+Aucune caméra détectée.	Камеры не обнаружены.
+Aucune image sélectionnée	Образ не выбран
+Aucune image sélectionnée. Choisissez un fichier .img dans la liste de gauche.	Образ не выбран. Выберите файл .img в списке слева.
+Aucune partition modifiée	Ни один раздел не изменён
+Aucune table de partitions. Dump PIT pour l'afficher, ou Start Flash pour la lire depuis le téléphone.	Нет таблицы разделов. Нажмите Dump PIT для отображения или Start Flash для чтения с телефона.
+Audio faible latence	Аудио с низкой задержкой
+Audio professionnel	Профессиональное аудио
+Auto reboot	Автоперезагрузка
+Autofocus	Автофокус
+Autoriser la rétrogradation	Разрешить откат
+Avant	Передняя
+Baromètre	Барометр
+Baseband	Базовый модуль
+Batterie	Батарея
+Batterie {} %	Батарея {}%
+Bloc LZ4 invalide	Недопустимый блок LZ4
+Bloc LZ4 tronqué (copie littérale)	Усечённый блок LZ4 (копирование литералов)
+Bloc LZ4 tronqué (littéraux)	Усечённый блок LZ4 (литералы)
+Bloc LZ4 tronqué (longueur match)	Усечённый блок LZ4 (длина совпадения)
+Bloc LZ4 tronqué (offset)	Усечённый блок LZ4 (смещение)
+Bloc LZ4 trop grand	Блок LZ4 слишком большой
+Blocs	Блоки
+Bloquée réseau	Заблокировано по сети
+Bonne	Хорошее
+Boot temporaire	Временная загрузка
+Boot temporaire (sans écriture)	Временная загрузка (без записи)
+Boot temporaire en cours…	Выполняется временная загрузка…
+Boot temporaire indisponible avec Heimdall	Временная загрузка недоступна с Heimdall
+Boot temporaire indisponible dans Android	Временная загрузка недоступна в Android
+Boot temporaire prêt	Временная загрузка готова
+Boot temporaire terminé : le téléphone démarre sur « {} » sans modifier la mémoire. Un redémarrage normal restaure le système installé.	Временная загрузка завершена: телефон запускается с «{}» без изменения памяти. Обычная перезагрузка восстановит установленную систему.
+Boot temporaire terminé.	Временная загрузка завершена.
+Bootloader	Загрузчик
+Bootloader (fastboot)	Загрузчик (fastboot)
+Bootloader FAIL (0xFFFFFFFF)	Ошибка загрузчика (0xFFFFFFFF)
+Bootloader déverrouillé	Загрузчик разблокирован
+Bootloader déverrouillé · {slot_detail}	Загрузчик разблокирован · {slot_detail}
+Bootloader déverrouillé · {slot_detail} · cible {partition}	Загрузчик разблокирован · {slot_detail} · цель {partition}
+Bootloader non vérifié	Загрузчик не проверен
+Bootloader verrouillé	Загрузчик заблокирован
+Bootloader verrouillé (unlocked: {unlocked})	Загрузчик заблокирован (unlocked: {unlocked})
+Bootloader verrouillé ou état illisible	Загрузчик заблокирован или состояние не читается
+Bootloader verrouillé ou état non confirmé : le flashage est annulé. Le téléphone redémarre normalement.	Загрузчик заблокирован или состояние не подтверждено: прошивка отменена. Телефон перезагружается обычно.
+Bootloader à confirmer	Загрузчик требует подтверждения
+Boussole	Компас
+Boîte à outils Android	Набор инструментов Android
+Branchez un téléphone en USB avec le débogage USB activé, puis choisissez-le dans la liste à gauche.	Подключите телефон по USB с включённой отладкой USB, затем выберите его в списке слева.
+Branchez un téléphone en USB, activez le débogage USB dans les options pour développeurs, puis autorisez ce PC sur le téléphone.	Подключите телефон по USB, включите отладку USB в параметрах разработчика, затем разрешите этот ПК на телефоне.
+Branchez-le en USB avec le débogage USB activé, ou démarrez-le en mode bootloader.	Подключите его по USB с включённой отладкой USB или запустите в режиме загрузчика.
+Build	Сборка
+Build affiché	Отображаемая сборка
+Build {build}	Сборка {build}
+Caméra (toutes)	Камера (все)
+Caméra : RAW	Камера: RAW
+Caméra : capteur manuel	Камера: ручной сенсор
+Caméra : niveau complet	Камера: полный уровень
+Caméra : post-traitement manuel	Камера: ручная постобработка
+Caméra avant	Фронтальная камера
+Caméras ({})	Камеры ({})
+Cannot map {fname} to PIT	Не удалось сопоставить {fname} с PIT
+Cannot open PIT file: {e}	Не удалось открыть файл PIT: {e}
+Capacité de conception	Проектная ёмкость
+Capacité max actuelle	Текущая максимальная ёмкость
+Capteur OEM 13	Датчик OEM 13
+Capteur SAR	Датчик SAR
+Capteur de lumière	Датчик освещённости
+Capteur de proximité	Датчик приближения
+Capteur non-UI	Датчик не-UI
+Capteurs ({})	Датчики ({})
+Capteurs haute précision	Высокоточные датчики
+Captures par jointures	Совместные захваты
+Caractéristiques	Характеристики
+Carte	Карта
+Carte SD ciblée (--tflash)	Целевая SD-карта (--tflash)
+Ce fichier est une archive ZIP, pas une image .img.	Этот файл — ZIP-архив, а не образ .img.
+Ce n'est pas un fichier.	Это не файл.
+Ce n'est pas une frame LZ4	Это не кадр LZ4
+Ce téléphone Samsung ne prend pas en charge fastboot : il utilise le mode Download (Odin / Heimdall). Redémarrez-le en mode Download et ouvrez l'onglet Heimdall.	Этот телефон Samsung не поддерживает fastboot: он использует режим Download (Odin / Heimdall). Перезагрузите его в режим Download и откройте вкладку Heimdall.
+Ces options sont ajoutées à la commande heimdall flash. --repartition exige un fichier PIT.	Эти параметры добавляются к команде heimdall flash. --repartition требует файл PIT.
+Cette catégorie fonctionne seulement quand un téléphone Samsung est en mode Download et qu'un port série Odin est détecté sur le PC.	Эта категория работает только когда телефон Samsung находится в режиме Download и на ПК обнаружен последовательный порт Odin.
+Cette catégorie fonctionne seulement quand un téléphone Samsung est en mode Download et que Heimdall le détecte.	Эта категория работает только когда телефон Samsung находится в режиме Download и его обнаруживает Heimdall.
+Cette image est de type « {} ». Le boot temporaire attend une image boot Android (boot.img ou recovery.img, magic ANDROID!).	Этот образ имеет тип «{}». Временная загрузка ожидает загрузочный образ Android (boot.img или recovery.img, magic ANDROID!).
+Cette opération remplace le contenu de la partition choisie. Si l'image est mauvaise ou si le câble est débranché pendant l'écriture, le téléphone peut ne plus démarrer.	Эта операция заменяет содержимое выбранного раздела. Если образ неверный или кабель отсоединён во время записи, телефон может перестать загружаться.
+Charge counter	Счётчик заряда
+Chargée	Заряжена
+Checksum bloc LZ4 tronqué	Усечённая контрольная сумма блока LZ4
+Checksum contenu LZ4 tronqué	Усечённая контрольная сумма содержимого LZ4
+Chemin de port invalide	Недопустимый путь к порту
+Chemin du fichier .pit (optionnel)	Путь к файлу .pit (необязательно)
+Chemin du fichier .pit (vide = PIT du téléphone)	Путь к файлу .pit (пусто = PIT телефона)
+Choisir un APK	Выберите APK
+Choisir un fichier Odin	Выберите файл Odin
+Choisir une image	Выберите образ
+Choisissez la partition PIT à écrire	Выберите раздел PIT для записи
+Choisissez la partition à écrire	Выберите раздел для записи
+Choisissez le mode dans lequel redémarrer le téléphone.	Выберите режим перезагрузки телефона.
+Choisissez un fichier .img dans la liste de gauche.	Выберите файл .img в списке слева.
+Choisissez un fichier .pit avant d'activer --repartition.	Выберите файл .pit перед включением --repartition.
+Choisissez un fichier pour {}.	Выберите файл для {}.
+Choisissez une application dans la liste de gauche pour voir ses informations et la gérer.	Выберите приложение в списке слева, чтобы просмотреть сведения и управлять им.
+Choisissez une partition à écrire (ex. boot, recovery, vendor).	Выберите раздел для записи (например, boot, recovery, vendor).
+Clavier : tapez directement ; Alt+← et Alt+→ pour Retour et Accueil.	Клавиатура: печатайте напрямую; Alt+← и Alt+→ для «Назад» и «Домой».
+Cliquez sur Actualiser pour lire la fiche technique.	Нажмите «Обновить», чтобы прочитать характеристики.
+Close session: device already disconnected (ok)	Закрытие сессии: устройство уже отключено (ok)
+Cochez PIT et choisissez un fichier .pit.	Отметьте PIT и выберите файл .pit.
+Code de sortie : {}	Код выхода: {}
+Coins arrondis	Скруглённые углы
+Commande adb shell…	Команда adb shell…
+Commande arrêtée.	Команда остановлена.
+Commande envoyée : {}	Команда отправлена: {}
+Commandes et astuces	Команды и подсказки
+Comment passer en mode Download	Как перейти в режим Download
+Compteur de charge	Счётчик заряда
+Compteur de pas	Счётчик шагов
+Configuration du port série impossible ({e})	Не удалось настроить последовательный порт ({e})
+Confirmer	Подтвердить
+Confirmer ?	Подтвердить?
+Connectivité & réseaux	Связь и сети
+Connecté	Подключён
+Console	Консоль
+Console ADB	Консоль ADB
+Contrôle de la compatibilité fastboot de l'appareil.	Проверка совместимости устройства с fastboot.
+Contrôles Heimdall	Проверки Heimdall
+Contrôles avant opération	Проверки перед операцией
+Contrôles dans le bootloader	Проверки в загрузчике
+Copie {partition} avant le flashage	Резервная копия {partition} перед прошивкой
+Correctif	Патч
+Correctif de sécurité	Патч безопасности
+Correctif {} · Android {}	Патч {} · Android {}
+Couper l'alimentation	Отключить питание
+Courant max de charge	Максимальный ток зарядки
+Ctrl+Shift+V : coller le texte du PC dans le téléphone.	Ctrl+Shift+V: вставить текст с ПК в телефон.
+Cœurs	Ядра
+Date de compilation	Дата сборки
+Densité	Плотность
+Design capacity	Номинальная ёмкость
+Destination	Назначение
+Device detected	Устройство обнаружено
+Device rebooted — COM closed (expected)	Устройство перезагружено — COM закрыт (ожидаемо)
+Diagnostic du téléphone en cours	Идёт диагностика телефона
+Diagnostic impossible	Диагностика невозможна
+Diagnostic limité avec Heimdall	Ограниченная диагностика с Heimdall
+Diagnostic limité en mode Recovery	Ограниченная диагностика в режиме Recovery
+Disabled	Отключено
+Disponible	Доступно
+Dock powered	Док-станция с питанием
+Données mobiles	Мобильные данные
+Dossier	Папка
+Dossier des sauvegardes : {}	Папка резервных копий: {}
+Dossier parent	Родительская папка
+Double tap (dos)	Двойное касание (задняя панель)
+Downloads	Загрузки
+Dump PIT	Дамп PIT
+Débogage USB à autoriser	Требуется авторизовать отладку по USB
+Débogueur (debuggable)	Отладчик (debuggable)
+Décharge	Разрядка
+Découpe en haut ({t} px)	Верхний вырез ({t} px)
+Défaillance	Неисправность
+Définition	Разрешение
+Délai dépassé pendant la lecture de la partition.	Превышено время ожидания при чтении раздела.
+Démarrage temporaire de l'image	Временная загрузка образа
+Démarrage vérifié	Проверенная загрузка
+Démarrage…	Запуск…
+Démarrer	Запустить
+Démarrer en mode Bootloader ?	Перезагрузить в Bootloader?
+Démarrer en mode Download ?	Перезагрузить в режим Download?
+Démarrer en mode Fastbootd ?	Перезагрузить в Fastbootd?
+Démarrer en mode Recovery ?	Перезагрузить в Recovery?
+Démarrer temporairement	Временно запустить
+Démarrer temporairement cette image ?	Временно запустить этот образ?
+Désactivez la sauvegarde automatique pour flasher sans copie de secours, ou démarrez dans Android pour sauvegarder la partition.	Отключите автоматическое резервное копирование для прошивки без резервной копии или загрузитесь в Android, чтобы сохранить раздел.
+Désactivé	Отключено
+Désactivée	Отключена
+Désinstaller	Удалить
+Désinstaller l'application ?	Удалить приложение?
+Détecter	Обнаружить
+Détecteur d'ascenseur	Датчик лифта
+Détecteur d'inclinaison	Датчик наклона
+Détecteur de pas	Шагомер
+Détection d'appel	Определение вызова
+Détection d'immobilité	Определение неподвижности
+Détection de grande zone	Определение большой области
+Détection de main	Определение руки
+Détection de mouvement	Определение движения
+Détection du téléphone avec Heimdall…	Поиск телефона с помощью Heimdall…
+Détection du téléphone en mode Download	Поиск телефона в режиме Download
+Détection en poche	Определение в кармане
+Déverrouillé	Разблокировано
+EFS clear	Очистка EFS
+EFS clear activé : les données EFS seront effacées. Risque élevé de perte IMEI / réseau.	Очистка EFS включена: данные EFS будут удалены. Высокий риск потери IMEI / сети.
+Effacer	Очистить
+Effacer EFS pendant le flash (risque élevé)	Очистить EFS во время прошивки (высокий риск)
+Effacer la recherche	Очистить поиск
+Empreinte du build	Отпечаток сборки
+Empty PIT	Пустой PIT
+En cas d'échec, aucune copie de la partition ne sera disponible pour restaurer le téléphone.	В случае сбоя не будет резервной копии раздела для восстановления телефона.
+En charge	Зарядка
+En cours…	Выполняется…
+En-tête LZ4 tronqué	Усечённый заголовок LZ4
+En-tête boot	Заголовок boot
+En-tête boot illisible : taille de noyau nulle.	Нечитаемый заголовок boot: размер ядра равен нулю.
+En-tête de bloc LZ4 tronqué	Усечённый заголовок блока LZ4
+Encoche	Вырез
+Enregistrer le fichier PIT du téléphone sur le PC.	Сохранить файл PIT телефона на ПК.
+Envoi de l'image pour un boot temporaire…	Отправка образа для временной загрузки…
+Envoi de la commande de redémarrage…	Отправка команды перезагрузки…
+Envoyer	Отправить
+Erreur	Ошибка
+Erreur de lecture	Ошибка чтения
+Espace total	Общий объём
+Extinction de l'écran	Выключение экрана
+Exécutez des commandes adb shell sur l'appareil.	Выполняйте команды adb shell на устройстве.
+Exécution…	Выполнение…
+FEATURES	ФУНКЦИИ
+FICHIER APK	ФАЙЛ APK
+FeliCa (NFC Japon)	FeliCa (NFC Япония)
+Fermer l'écran PC	Закрыть экран ПК
+Fermer la fenêtre du miroir arrête scrcpy.	Закрытие окна зеркалирования остановит scrcpy.
+Fermer écran PC	Закрыть экран ПК
+Fiche technique complète de l'appareil sélectionné.	Полные технические характеристики выбранного устройства.
+Fiche technique complète du téléphone	Полные технические характеристики телефона
+Fichier	Файл
+Fichier .pit…	Файл .pit…
+Fichier PIT (optionnel)	Файл PIT (необязательно)
+Fichier PIT introuvable	Файл PIT не найден
+Fichier PIT introuvable : {}	Файл PIT не найден: {}
+Fichier PIT requis pour repartitionner	Для переразметки нужен файл PIT
+Fichier PIT · {}	Файл PIT · {}
+Fichier illisible : {e}	Нечитаемый файл: {e}
+Fichier introuvable : {raw}	Файл не найден: {raw}
+Fichier trop petit pour être une image.	Файл слишком мал для образа.
+File d'installation	Очередь установки
+Filtrer les propriétés…	Фильтр свойств…
+Firmware	Прошивка
+Firmware .tar.md5 / .img / .lz4…	Прошивка .tar.md5 / .img / .lz4…
+Flash	Прошивка
+Flash PIT	Прошить PIT
+Flash completed successfully	Прошивка завершена успешно
+Flash completed — device rebooting	Прошивка завершена — устройство перезагружается
+Flash finished — session closed	Прошивка завершена — сеанс закрыт
+Flash images	Прошить образы
+Flashage	Прошивка
+Flashage (écriture)	Прошивка (запись)
+Flashage Heimdall (mode Download)	Прошивка Heimdall (режим Download)
+Flashage Heimdall en cours…	Выполняется прошивка Heimdall…
+Flashage Heimdall terminé : le téléphone a redémarré dans Android.	Прошивка Heimdall завершена: телефон перезагрузился в Android.
+Flashage Heimdall terminé.	Прошивка Heimdall завершена.
+Flashage Heimdall terminé. Le téléphone reste en mode Download.	Прошивка Heimdall завершена. Телефон остаётся в режиме Download.
+Flashage Heimdall terminé. Le téléphone répond en ADB mais Android n'a pas encore fini de démarrer.	Прошивка Heimdall завершена. Телефон отвечает по ADB, но Android ещё не завершил загрузку.
+Flashage Samsung en mode Download (protocole Odin / LOKE) : firmware BL, AP, CP, CSC et USERDATA.	Прошивка Samsung в режиме Download (протокол Odin / LOKE): прошивка BL, AP, CP, CSC и USERDATA.
+Flashage Samsung en mode Download : disponible seulement si Heimdall détecte le téléphone.	Прошивка Samsung в режиме Download: доступна, только если Heimdall обнаружил телефон.
+Flashage avec Heimdall	Прошивка через Heimdall
+Flashage en cours…	Выполняется прошивка…
+Flashage fastboot non supporté	Прошивка через fastboot не поддерживается
+Flashage indisponible dans Android	Прошивка недоступна в Android
+Flashage indisponible en mode {}	Прошивка недоступна в режиме {}
+Flashage terminé : le téléphone a redémarré dans Android.	Прошивка завершена: телефон перезагрузился в Android.
+Flashage terminé.	Прошивка завершена.
+Flashage terminé. Le téléphone répond en ADB mais Android n'a pas encore fini de démarrer.	Прошивка завершена. Телефон отвечает по ADB, но Android ещё не завершил загрузку.
+Flasher	Прошить
+Flasher PIT	Прошить PIT
+Flasher ce fichier PIT ?	Прошить этот файл PIT?
+Flasher cette image ?	Прошить этот образ?
+Flasher {partition}	Прошить {partition}
+Flasher {partition} (Heimdall)	Прошить {partition} (Heimdall)
+Flashez une partition en mode Recovery ou Fastboot, avec contrôles de sécurité.	Прошивайте раздел в режиме Recovery или Fastboot с проверками безопасности.
+Fonction Heimdall	Функция Heimdall
+Fonctionnalités déclarées ({})	Заявленные функции ({})
+Forcer l'arrêt	Остановить принудительно
+Format d'image	Формат образа
+Formulaire réinitialisé.	Форма сброшена.
+Front	Фронтальная
+Fréquence cardiaque	Частота пульса
+Fréquence maximale	Максимальная частота
+Full	Полный
+Fuseau horaire	Часовой пояс
+Geste de prise en main	Жест подъёма
+Gravité	Гравитация
+Gyroscope	Гироскоп
+Gyroscope non calibré	Неоткалиброванный гироскоп
+Gérez les applications installées sur le téléphone.	Управляйте приложениями, установленными на телефоне.
+Gérez votre téléphone Android depuis le PC.	Управляйте телефоном Android с ПК.
+Handshake OK (LOKE)	Рукопожатие выполнено (LOKE)
+Handshake failed (got {got}, expected LOKE)	Ошибка рукопожатия (получено {got}, ожидалось LOKE)
+Handshake: ODIN -> LOKE	Рукопожатие: ODIN -> LOKE
+Hors ligne	Не в сети
+Humidité relative	Относительная влажность
+Identité & construction	Идентификация и сборка
+Image	Образ
+Image : Android {img_major} · Téléphone : Android {dev_major}. Le téléphone ne démarrerait probablement pas.	Образ: Android {img_major} · Телефон: Android {dev_major}. Телефон, вероятно, не загрузится.
+Image : correctif {} · Téléphone : correctif {}. Cette image ne correspond pas à la version installée : le téléphone peut ne plus démarrer.	Образ: патч {} · Телефон: патч {}. Образ не соответствует установленной версии: телефон может перестать загружаться.
+Image binaire brute	Сырой бинарный образ
+Image boot Android	Загрузочный образ Android
+Image boot pour une autre partition	Загрузочный образ для другого раздела
+Image d'une autre version d'Android	Образ другой версии Android
+Image d'une autre version du système	Образ другой версии системы
+Image envoyée : le téléphone démarre dessus temporairement	Образ отправлен: телефон временно загружается с него
+Image incompatible avec la partition	Образ несовместим с разделом
+Image incompatible avec vendor_boot	Образ несовместим с vendor_boot
+Image invalide	Недопустимый образ
+Image non démarrable en boot temporaire	Образ не может быть временно загружен
+Image sparse Android	Разреженный образ Android (sparse)
+Image sélectionnée	Выбранный образ
+Image trop grande pour la partition	Образ слишком велик для раздела
+Image valide	Допустимый образ
+Image vbmeta (AVB)	Образ vbmeta (AVB)
+Image vendor_boot	Образ vendor_boot
+Image {} · partition {} {}.	Образ {} · раздел {} {}.
+Image {} · partition {} {}. L'image est écrite telle quelle.	Образ {} · раздел {} {}. Образ записывается как есть.
+Impossible d'ouvrir l'archive : {e}	Не удалось открыть архив: {e}
+Impossible d'ouvrir {path} ({e}). Vérifiez le mode Download et les droits sur le port série.	Не удалось открыть {path} ({e}). Проверьте режим Download и права доступа к последовательному порту.
+Impossible d'écrire le fichier PIT : {e}	Не удалось записать файл PIT: {e}
+Impossible de créer le dossier de sauvegarde : {e}	Не удалось создать папку резервной копии: {e}
+Impossible de créer « {} » : {e}	Не удалось создать «{}»: {e}
+Impossible de lancer adb : {e}	Не удалось запустить adb: {e}
+Impossible de lancer scrcpy : {e}	Не удалось запустить scrcpy: {e}
+Impossible de lancer « {program} » : {e}. Installez adb (android-tools / platform-tools).	Не удалось запустить «{program}»: {e}. Установите adb (android-tools / platform-tools).
+Impossible de lancer « {program} » : {e}. Installez fastboot (android-tools / platform-tools).	Не удалось запустить «{program}»: {e}. Установите fastboot (android-tools / platform-tools).
+Impossible de lire androidboot.verifiedbootstate dans /proc/cmdline.	Не удалось прочитать androidboot.verifiedbootstate из /proc/cmdline.
+Impossible de lire ce dossier : {e}	Не удалось прочитать эту папку: {e}
+Impossible de lire l'état du téléphone.	Не удалось прочитать состояние телефона.
+Impossible de lire la fiche technique	Не удалось прочитать характеристики устройства
+Impossible de lire la liste des applications.	Не удалось прочитать список приложений.
+Impossible de lire les applications	Не удалось прочитать приложения
+Impossible de lire les informations du téléphone.	Не удалось прочитать информацию о телефоне.
+Impossible de vérifier le support fastboot en mode Recovery. Démarrez le téléphone en mode Bootloader pour flasher.	Не удалось проверить поддержку fastboot в режиме Recovery. Загрузите телефон в режим Bootloader для прошивки.
+Imprimer PIT	Вывести PIT
+Imprimer le PIT	Вывести PIT
+Inclure ce slot dans le flash	Включить этот слот в прошивку
+Inclure le fichier PIT	Включить файл PIT
+Inconnu	Неизвестно
+Inconnue	Неизвестно
+Indisponible avec Heimdall	Недоступно с Heimdall
+Indisponible avec Heimdall : désactivez la sauvegarde	Недоступно с Heimdall: отключите резервное копирование
+Infos	Сведения
+Infrarouge	Инфракрасный порт
+Infrarouge (télécommande)	Инфракрасный порт (пульт ДУ)
+Installation de {} APK…	Установка {} APK…
+Installation en cours…	Идёт установка…
+Installation terminée : {ok} APK installé(s)	Установка завершена: установлено APK: {ok}
+Installation terminée : {ok} réussi(s), {fail} échec(s)	Установка завершена: успешно: {ok}, ошибок: {fail}
+Installation…	Установка…
+Installer	Установить
+Installer ({n})	Установить ({n})
+Installez des applications sur l'appareil sélectionné.	Устанавливайте приложения на выбранное устройство.
+Jamais	Никогда
+Jaune (clé personnalisée)	Жёлтый (пользовательский ключ)
+Je comprends les risques	Я понимаю риски
+Je veux démarrer temporairement cette image.	Я хочу временно загрузиться с этого образа.
+Je veux flasher cette image sur ce téléphone.	Я хочу прошить этот образ на этот телефон.
+Journal Heimdall	Журнал Heimdall
+Journal fastboot	Журнал fastboot
+Journal scrcpy	Журнал scrcpy
+L'appareil n'est pas prêt (débogage USB non autorisé ?).	Устройство не готово (отладка по USB не разрешена?).
+L'application « {package} » et toutes ses données seront supprimées du téléphone.	Приложение «{package}» и все его данные будут удалены с телефона.
+L'image a été écrite avec Heimdall mais le téléphone n'a pas répondu dans les 3 minutes. Attendez encore un peu ou redémarrez-le manuellement. Si besoin, reflashez {partition} avec Heimdall.	Образ записан через Heimdall, но телефон не ответил за 3 минуты. Подождите немного или перезагрузите его вручную. При необходимости перепрошейте {partition} через Heimdall.
+L'image est écrite mais le téléphone n'a pas redémarré. Maintenez Marche/Arrêt pour l'éteindre puis rallumez-le. En cas de problème, flashez la sauvegarde : fastboot flash {partition} « {} »	Образ записан, но телефон не перезагрузился. Удерживайте кнопку питания, чтобы выключить его, затем включите снова. При проблеме прошейте резервную копию: fastboot flash {partition} "{}"
+L'image est écrite mais le téléphone n'a pas répondu dans les 3 minutes. Attendez encore un peu. S'il ne démarre pas, maintenez Volume bas + Marche/Arrêt pour entrer dans le bootloader, puis restaurez : fastboot flash {partition} « {} »	Образ записан, но телефон не ответил за 3 минуты. Подождите ещё немного. Если он не загружается, удерживайте Громкость вниз + Питание, чтобы войти в bootloader, затем восстановите: fastboot flash {partition} "{}"
+L'image sera écrite sur la carte SD insérée, pas sur la mémoire interne.	Образ будет записан на вставленную SD-карту, а не во встроенную память.
+L'image sélectionnée est une image boot Android. Elle doit être écrite sur boot, init_boot ou recovery, pas sur {partition}.	Выбранный образ — загрузочный образ Android. Его нужно записывать в boot, init_boot или recovery, а не в {partition}.
+L'écriture sur {partition} est bloquée par sécurité (risque de brick ou de perte de données). Choisissez boot, recovery, vendor, etc.	Запись в {partition} заблокирована в целях безопасности (риск «кирпича» или потери данных). Выберите boot, recovery, vendor и т. д.
+L'état sera vérifié dans fastboot (unlocked: yes) avant l'écriture.	Перед записью состояние будет проверено в fastboot (unlocked: yes).
+LOGICIEL ({})	ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ({})
+La batterie et la version Android ne sont pas lisibles en Recovery. Le bootloader sera contrôlé dans fastboot avant l'écriture. La sauvegarde nécessite Android ou doit être désactivée.	Заряд батареи и версию Android нельзя прочитать в Recovery. Перед записью bootloader будет проверен в fastboot. Резервное копирование требует Android или должно быть отключено.
+La commande de redémarrage a échoué	Команда перезагрузки не выполнена
+La fenêtre du miroir reste devant les autres fenêtres	Окно зеркала остаётся поверх других окон
+La fenêtre du miroir s'est fermée{suffix}.	Окно зеркала закрылось{suffix}.
+La lecture de la partition est vide (root refusé ou partition introuvable).	Чтение раздела пустое (root отклонён или раздел не найден).
+La partition vendor_boot attend une image avec l'en-tête VNDRBOOT.	Раздел vendor_boot ожидает образ с заголовком VNDRBOOT.
+La partition {partition} actuelle sera copiée dans {} avant le flashage.	Текущий раздел {partition} будет скопирован в {} перед прошивкой.
+La partition {partition} attend une image boot Android (magic ANDROID!). L'image sélectionnée est de type « {} ».	Раздел {partition} ожидает загрузочный образ Android (магия ANDROID!). Выбранный образ имеет тип «{}».
+La partition « {partition} » est invalide ou bloquée par sécurité. Aucune écriture n'a été effectuée.	Раздел «{partition}» недействителен или заблокирован в целях безопасности. Запись не выполнялась.
+La résolution est limitée pour réduire la latence. Les options sont appliquées au prochain lancement du miroir.	Разрешение ограничено для снижения задержки. Параметры применяются при следующем запуске зеркала.
+La sauvegarde de partition n'est pas disponible avec Heimdall. Désactivez la sauvegarde automatique puis réessayez. Rien n'a été modifié.	Резервное копирование разделов недоступно с Heimdall. Отключите автоматическое резервное копирование и повторите попытку. Ничего не изменено.
+La taille de {partition} n'a pas été lue. Vérifiez que l'image ({}) n'est pas plus grande que cette partition.	Не удалось прочитать размер {partition}. Проверьте, что образ ({}) не больше этого раздела.
+Laissez vide pour lire le PIT du téléphone connecté. Vous pouvez aussi choisir un fichier .pit dans la liste à gauche.	Оставьте пустым, чтобы прочитать PIT с подключённого телефона. Также можно выбрать файл .pit в списке слева.
+Lancer la détection	Запустить обнаружение
+Lancer le flash Odin ?	Запустить прошивку Odin?
+Lancer le miroir	Запустить зеркало
+Langue	Язык
+Le boot temporaire envoie l'image au bootloader et démarre dessus sans l'écrire. En cas d'échec, le téléphone reste en mode bootloader et redémarre normalement après un redémarrage.	Временная загрузка отправляет образ в bootloader и загружается с него без записи. При ошибке телефон остаётся в режиме bootloader и нормально перезагружается после перезапуска.
+Le boot temporaire n'écrit rien dans la mémoire du téléphone : aucune sauvegarde n'est nécessaire.	Временная загрузка ничего не записывает в память телефона: резервная копия не нужна.
+Le boot temporaire n'écrit rien dans la mémoire du téléphone.	Временная загрузка ничего не записывает в память телефона.
+Le correctif de sécurité de l'image ou du téléphone est illisible.	Не удалось прочитать патч безопасности образа или телефона.
+Le fichier PIT du téléphone sera enregistré dans ce fichier.	Файл PIT телефона будет сохранён в этот файл.
+Le flashage d'une partition PIT, le boot temporaire et la sauvegarde ne sont disponibles que pour un téléphone détecté par Heimdall.	Прошивка раздела PIT, временная загрузка и резервное копирование доступны только для телефона, обнаруженного Heimdall.
+Le mode Download ne permet pas de lire la version d'Android ni la batterie.	В режиме Download нельзя прочитать версию Android и уровень заряда батареи.
+Le redémarrage ADB n'est pas disponible dans ce mode.	Перезагрузка через ADB недоступна в этом режиме.
+Le slot actif (_a ou _b) est ajouté automatiquement si la partition le prend en charge. Pour une autre partition, tapez son nom exact (ex. recovery_b).	Активный слот (_a или _b) добавляется автоматически, если раздел это поддерживает. Для другого раздела введите его точное имя (например, recovery_b).
+Le slot actif a changé ({slot_now} au lieu de {}). Flashage annulé par sécurité ; actualisez le diagnostic et réessayez.	Активный слот изменился ({slot_now} вместо {}). Прошивка отменена в целях безопасности; обновите диагностику и повторите попытку.
+Le tableau de partitions du téléphone sera réécrit. Risque élevé de brick si le PIT ne correspond pas au modèle.	Таблица разделов телефона будет перезаписана. Высокий риск «кирпича», если PIT не соответствует модели.
+Le tableau de partitions du téléphone va être réécrit. Un PIT qui ne correspond pas au modèle peut rendre le téléphone inutilisable. Ne débranchez pas le câble.	Таблица разделов телефона будет перезаписана. PIT, не соответствующий модели, может сделать телефон непригодным. Не отключайте кабель.
+Le téléphone Samsung redémarre en mode Download. Ce mode sert à flasher avec Odin ou Heimdall. Ne débranchez pas le câble pendant une écriture.	Телефон Samsung перезагружается в режим Download. Этот режим используется для прошивки через Odin или Heimdall. Не отключайте кабель во время записи.
+Le téléphone démarre sur l'image sans modifier la mémoire. Un redémarrage normal restaure le système installé. Ne débranchez pas le câble pendant l'envoi.	Телефон загружается с образа без изменения памяти. Обычная перезагрузка восстановит установленную систему. Не отключайте кабель во время передачи.
+Le téléphone démarre temporairement sur l'image choisie. Aucune partition n'est écrite : un redémarrage normal restaure le système installé.	Телефон временно загружается с выбранного образа. Разделы не записываются: обычная перезагрузка восстановит установленную систему.
+Le téléphone démarrera sur l'image sans écrire aucune partition.	Телефон загрузится с образа, не записывая ни один раздел.
+Le téléphone est en mode Bootloader (Fastboot).	Телефон в режиме Bootloader (Fastboot).
+Le téléphone est en mode Download (Heimdall) : ADB n'est pas disponible.	Телефон в режиме Download (Heimdall): ADB недоступен.
+Le téléphone est en mode Recovery : il peut être redémarré dans le bootloader pour flasher. La batterie et la version Android ne sont pas vérifiables dans ce mode.	Телефон в режиме Recovery: его можно перезагрузить в bootloader для прошивки. Уровень заряда батареи и версию Android в этом режиме проверить нельзя.
+Le téléphone est en mode Sideload (envoi d'un paquet).	Телефон в режиме Sideload (отправка пакета).
+Le téléphone est en mode bootloader : le diagnostic complet n'est pas disponible dans ce mode. Revenez dans Android pour un diagnostic complet.	Телефон в режиме bootloader: полная диагностика в этом режиме недоступна. Вернитесь в Android для полной диагностики.
+Le téléphone est en mode bootloader mais fastboot ne répond pas. Vérifiez le câble USB et les droits USB (udev).	Телефон в режиме bootloader, но fastboot не отвечает. Проверьте кабель USB и права доступа USB (udev).
+Le téléphone n'a pas répondu en 3 min	Телефон не ответил за 3 мин
+Le téléphone n'est pas apparu en mode bootloader. Vérifiez le câble USB et les droits USB (udev) pour fastboot. Aucun flash n'a été effectué.	Телефон не появился в режиме bootloader. Проверьте кабель USB и права USB (udev) для fastboot. Прошивка не выполнялась.
+Le téléphone n'est pas détecté en mode Download par Heimdall. Vérifiez le câble USB, le mode Download et les droits USB (udev) pour Samsung. Aucune écriture n'a été effectuée.	Heimdall не обнаруживает телефон в режиме Download. Проверьте кабель USB, режим Download и права USB (udev) для Samsung. Запись не выполнялась.
+Le téléphone n'est pas rooté, donc la partition ne peut pas être copiée. Désactivez la sauvegarde automatique pour flasher sans copie de secours.	Телефон не рутирован, поэтому раздел нельзя скопировать. Отключите автоматическое резервное копирование, чтобы прошить без резервной копии.
+Le téléphone passe en mode Emergency Download (Qualcomm). L'écran reste noir : c'est normal. Ce mode sert à flasher avec QFIL ou MiFlash.	Телефон переходит в режим Emergency Download (Qualcomm). Экран остаётся чёрным: это нормально. Этот режим используется для прошивки через QFIL или MiFlash.
+Le téléphone redémarre	Телефон перезагружается
+Le téléphone redémarre automatiquement (Heimdall)	Телефон автоматически перезагружается (Heimdall)
+Le téléphone redémarre dans Fastbootd, le mode fastboot utilisateur. Certaines opérations de flashage y sont disponibles.	Телефон перезагружается в Fastbootd — пользовательский режим fastboot. В нём доступны некоторые операции прошивки.
+Le téléphone redémarre dans le bootloader (Fastboot). Pour en sortir, maintenez le bouton Marche/Arrêt.	Телефон перезагружается в bootloader (Fastboot). Чтобы выйти, удерживайте кнопку питания.
+Le téléphone redémarre dans le menu de récupération. Utilisez les touches volume pour naviguer.	Телефон перезагружается в меню recovery. Используйте кнопки громкости для навигации.
+Le téléphone redémarre normalement dans Android.	Телефон нормально перезагружается в Android.
+Le téléphone reste allumé, mais son écran s'éteint	Телефон остаётся включённым, но его экран выключается
+Le téléphone reste en mode Download (--no-reboot)	Телефон остаётся в режиме Download (--no-reboot)
+Le téléphone s'éteint complètement. Le débogage USB ne sera plus disponible tant qu'il n'est pas rallumé.	Телефон полностью выключается. Отладка по USB будет недоступна, пока он снова не будет включён.
+Le téléphone va démarrer sur l'image. Aucune partition n'est modifiée : un redémarrage normal restaure le système installé. Ne débranchez pas le câble pendant l'envoi.	Телефон загрузится с образа. Ни один раздел не изменяется: обычная перезагрузка восстановит установленную систему. Не отключайте кабель во время передачи.
+Lecteur d'empreintes	Датчик отпечатков пальцев
+Lecture archive impossible : {e}	Не удалось прочитать архив: {e}
+Lecture courte dans l'archive	Короткое чтение из архива
+Lecture courte dans l'archive : {e}	Короткое чтение из архива: {e}
+Lecture de l'en-tête et calcul de l'empreinte SHA-256.	Чтение заголовка и вычисление хеша SHA-256.
+Lecture de l'état du bootloader…	Чтение состояния bootloader…
+Lecture de l'état du téléphone. Patientez quelques secondes.	Чтение состояния телефона. Подождите несколько секунд.
+Lecture de l'état du téléphone…	Чтение состояния телефона…
+Lecture de {partition}…	Чтение {partition}…
+Lecture des applications…	Чтение приложений…
+Lecture des informations du téléphone…	Чтение информации о телефоне…
+Lecture des informations…	Чтение информации…
+Lecture impossible : {e}	Не удалось прочитать: {e}
+Les partitions sélectionnées du téléphone vont être remplacées (BL, AP, CP, CSC, USERDATA). Si le firmware ne correspond pas au modèle ou si le câble est débranché pendant l'écriture, le téléphone peut ne plus démarrer.	Выбранные разделы телефона будут заменены (BL, AP, CP, CSC, USERDATA). Если прошивка не соответствует модели или кабель отключён во время записи, телефон может перестать загружаться.
+Ligne de commande du noyau	Командная строка ядра
+Localisation	Местоположение
+Localisation par réseau	Определение местоположения по сети
+Luminosité actuelle	Текущая яркость
+Luminosité arrière	Яркость подсветки
+Luminosité maximale	Максимальная яркость
+Lumière ambiante (usine)	Датчик освещённости (заводской)
+MATÉRIEL ({})	ОБОРУДОВАНИЕ ({})
+Magnétomètre	Магнитометр
+Magnétomètre non calibré	Непрокалиброванный магнитометр
+Marque	Бренд
+Matériel	Оборудование
+Membres TAR	Элементы TAR
+Microphone	Микрофон
+Miroir arrêté.	Зеркало остановлено.
+Miroir d'écran	Зеркало экрана
+Miroir d'écran arrêté.	Зеркало экрана остановлено.
+Miroir d'écran fermé.	Зеркало экрана закрыто.
+Miroir d'écran lancé.	Зеркало экрана запущено.
+Miroir d'écran scrcpy	Зеркало экрана scrcpy
+Miroir en cours dans une fenêtre séparée…	Зеркало работает в отдельном окне…
+Mode	Режим
+Mode Bootloader (Fastboot)	Режим Bootloader (Fastboot)
+Mode Download (Odin / Heimdall)	Режим Download (Odin / Heimdall)
+Mode Download vérifié · cible {partition}	Режим Download подтверждён · цель {partition}
+Mode Download · Heimdall	Режим Download · Heimdall
+Mode Recovery · ADB actif	Режим Recovery · ADB активен
+Mode Rescue · ADB actif	Режим Rescue · ADB активен
+Mode Sideload · ADB actif	Режим Sideload · ADB активен
+Mode avion	Режим полёта
+Mode de récupération	Режим восстановления
+Mode urgence Qualcomm (Xiaomi)	Режим аварийной загрузки Qualcomm (Xiaomi)
+Modes de couleur	Режимы цвета
+Modèle	Модель
+Modèle de sécurité compatible	Совместимая модель безопасности
+Morte	Не работает
+Mouvement significatif	Существенное движение
+Multi-touch	Мультитач
+Multi-touch (points distincts)	Мультитач (отдельные точки)
+Multi-touch (suivi des mains)	Мультитач (отслеживание рук)
+N'envoie pas le son du téléphone vers le PC	Не отправлять звук телефона на ПК
+NFC (toutes)	NFC (все)
+Natif	Нативный
+Ne pas vérifier la taille de l'image.	Не проверять размер образа.
+Niveau	Уровень
+Niveau API (SDK)	Уровень API (SDK)
+Nom	Имя
+Nom PIT Heimdall : il est mis en majuscules automatiquement. Vérifiez la partition dans le PIT du téléphone.	Имя раздела PIT для Heimdall: оно автоматически переводится в верхний регистр. Проверьте раздел в PIT телефона.
+Nom PIT exact (ex. BOOT, RECOVERY, VENDOR)	Точное имя PIT (например, BOOT, RECOVERY, VENDOR)
+Nom de code	Кодовое имя
+Nom de code {} · Numéro de série {}	Кодовое имя {} · Серийный номер {}
+Nom de paquet invalide.	Недопустимое имя пакета.
+Nom de partition (ex. recovery, vendor, boot_b)	Имя раздела (например, recovery, vendor, boot_b)
+Nom de partition invalide	Недопустимое имя раздела
+Nom du produit	Название продукта
+Non	Нет
+Non autorisé	Не авторизовано
+Non en charge	Не заряжается
+Non nécessaire	Не требуется
+Non nécessaire : le boot temporaire démarre directement	Не требуется: временная загрузка запускается напрямую
+Non nécessaire : le boot temporaire n'écrit rien	Не требуется: временная загрузка ничего не записывает
+Non prête	Не готово
+Note : case PIT cochée — utilisez Flash PIT avant Start si un repartitionnement est nécessaire.	Примечание: флажок PIT установлен — используйте Flash PIT перед Start, если нужно перераспределение разделов.
+Noyau	Ядро
+Noyau / ramdisk	Ядро / ramdisk
+Numéro de build	Номер сборки
+Numéro de série	Серийный номер
+Odin : terminé.	Odin: завершено.
+Odin : {message}	Odin: {message}
+Odin est disponible seulement quand un port série Samsung est détecté en mode Download.	Odin доступен только когда обнаружен последовательный порт Samsung в режиме Download.
+Odin indisponible	Odin недоступен
+Offset LZ4 invalide	Недопустимое смещение LZ4
+Open {} @ archive offset {}	Открыть {} @ смещение в архиве {}
+Opened {port}	Открыт {port}
+Option -d : accepte une version plus ancienne	Опция -d: принимает более старую версию
+Option -r : met à jour sans perdre les données	Опция -r: обновляет без потери данных
+Options	Опции
+Options Heimdall	Опции Heimdall
+Options d'installation	Параметры установки
+Options du miroir	Параметры зеркала
+Opérateur SIM	Оператор SIM
+Opération à risque	Опасная операция
+Orange (déverrouillé)	Orange (разблокирован)
+Orientation	Ориентация
+Orientation de l'appareil	Ориентация устройства
+Oui	Да
+Oui · Magisk {}	Да · Magisk {}
+Outils	Инструменты
+Ouverture impossible : {e}	Не удалось открыть: {e}
+Override	Переопределение
+PIN requis	Требуется PIN
+PIT enregistré : {}	PIT сохранён: {}
+PIT flash finished — session closed	Прошивка PIT завершена — сессия закрыта
+PIT flashed	PIT прошит
+PIT flashed — device rebooting	PIT прошит — устройство перезагружается
+PIT invalide (magic ou taille incorrecte)	Недопустимый PIT (неверная сигнатура или размер)
+PIT partitions: {}	Разделы PIT: {}
+PIT prêt ({} partitions)	PIT готов ({} разделов)
+PIT écrit sur le téléphone	PIT записан на устройство
+PUK requis	Требуется PUK
+Paliers CPU	Частоты CPU
+Paquets tiers	Сторонние пакеты
+Parcourir	Обзор
+Partition	Раздел
+Partition cible	Целевой раздел
+Partition ciblée	Выбранный раздел
+Partition critique bloquée	Критический раздел заблокирован
+Partition manquante	Отсутствует раздел
+Partition personnalisée	Пользовательский раздел
+Partition refusée : {partition}	Раздел отклонён: {partition}
+Partition unique (non A/B)	Один раздел (не A/B)
+Partitions	Разделы
+Passage en mode bootloader	Переход в режим загрузчика
+Passer en mode EDL ?	Перейти в режим EDL?
+Permissif (Permissive)	Permissive (разрешающий)
+Permissive	Разрешающий
+Pilote graphique	Графический драйвер
+Plage de lecture TAR invalide	Недопустимый диапазон чтения TAR
+Plan: {} stream(s), {} bytes flash payload	План: {} поток(ов), {} байт данных для прошивки
+Plateforme	Платформа
+Pleine	Полная
+Port	Порт
+Port Odin	Порт Odin
+Port prêt	Порт готов
+Port série Odin : non détecté	Последовательный порт Odin: не обнаружен
+Port série non ouvert	Последовательный порт не открыт
+Port série {path} indisponible ({e})	Последовательный порт {path} недоступен ({e})
+Position 6 axes	Положение по 6 осям
+Pour éviter les problèmes, redémarrez le téléphone en mode Recovery (ADB actif) ou en mode Bootloader/Fastboot avant de continuer.	Чтобы избежать проблем, перезагрузите телефон в режим Recovery (ADB активен) или Bootloader/Fastboot перед продолжением.
+Pression (usine)	Давление (заводское)
+Processeur, GPU & mémoire	Процессор, GPU и память
+Progression	Прогресс
+Propriétés système masquées : ro.boot.verifiedbootstate = {} et ro.boot.flash.locked = {} ne reflètent pas l'état réel (module de masquage actif). L'état réel est lu dans /proc/cmdline.	Скрытые системные свойства: ro.boot.verifiedbootstate = {} и ro.boot.flash.locked = {} не отражают реальное состояние (активен модуль скрытия). Реальное состояние читается из /proc/cmdline.
+Présent	Присутствует
+Présente	Присутствует
+Prêt	Готов
+Prête	Готова
+RAM disponible	Доступная RAM
+RAM normale	Обычная RAM
+RAM totale	Общая RAM
+Rafraîchissement	Частота обновления
+Rayon de {r} px	Радиус {r} px
+Reboot command sent	Команда перезагрузки отправлена
+Reboot recovery: COM dropped (expected)	Перезагрузка в Recovery: COM отключён (ожидаемо)
+Reboot to recovery	Перезагрузка в Recovery
+Reboot-to-recovery command sent	Команда перезагрузки в Recovery отправлена
+Reboot: COM dropped after reboot (expected)	Перезагрузка: COM отключён после перезагрузки (ожидаемо)
+Rechercher une application…	Поиск приложения…
+Reconnaissance d'activité	Распознавание активности
+Reconnaissance faciale	Распознавание лица
+Redémarrage	Перезагрузка
+Redémarrage dans le bootloader…	Перезагрузка в загрузчик…
+Redémarrage du téléphone	Перезагрузка телефона
+Redémarrage normal du téléphone	Обычная перезагрузка телефона
+Redémarrer en mode Recovery à la fin	Перезагрузить в Recovery по завершении
+Redémarrer le téléphone ?	Перезагрузить телефон?
+Redémarrer le téléphone après le flash	Перезагрузить телефон после прошивки
+Remplacer l'application	Заменить приложение
+Repartitionnement activé (--repartition)	Переразметка включена (--repartition)
+Repartitionnement activé : le tableau de partitions sera réécrit. Risque élevé de brick si le PIT ne correspond pas au téléphone.	Переразметка включена: таблица разделов будет перезаписана. Высокий риск кирпича, если PIT не соответствует телефону.
+Repartitionner avec le fichier PIT (risque élevé).	Переразметить с помощью файла PIT (высокий риск).
+Reprendre après une action --no-reboot.	Продолжить после действия --no-reboot.
+Reprise après --no-reboot (--resume)	Продолжение после --no-reboot (--resume)
+Reset	Сброс
+Rester en mode Download après l'action.	Оставаться в режиме Download после действия.
+Restreinte	Ограничено
+Retirer de la file	Убрать из очереди
+Retirer l'écran « Connect phone to PC » du téléphone.	Убрать экран « Connect phone to PC » с телефона.
+Retour dans Android	Возврат в Android
+Reusing open ODIN session (no re-handshake)	Повторное использование открытой сессии ODIN (без повторного рукопожатия)
+Rouge (échec de vérification)	Красный (проверка не пройдена)
+RÉSOLUTION MAXIMALE	МАКСИМАЛЬНОЕ РАЗРЕШЕНИЕ
+Réponse du téléphone illisible.	Нечитаемый ответ телефона.
+Réseau	Сеть
+Résultat Heimdall	Результат Heimdall
+Résultats	Результаты
+Sans --no-reboot, Heimdall redémarre le téléphone après avoir fermé l'écran.	Без --no-reboot Heimdall перезагружает телефон после закрытия экрана.
+Sans fil	Беспроводная связь
+Sans flash	Без вспышки
+Sans son	Без звука
+Santé	Состояние
+Sauvegarde	Резервная копия
+Sauvegarde automatique activée	Автоматическое резервное копирование включено
+Sauvegarde créée : {}	Резервная копия создана: {}
+Sauvegarde de la partition actuelle	Резервное копирование текущего раздела
+Sauvegarde désactivée	Резервное копирование отключено
+Sauvegarde et boot	Копия и загрузка
+Sauvegarde et flashage	Копия и прошивка
+Sauvegarde impossible : root absent	Невозможно создать копию: нет root
+Sauvegarde impossible : {e}. Le flashage est annulé et rien n'a été modifié.	Невозможно создать копию: {e}. Прошивка отменена, ничего не изменено.
+Sauvegarde impossible en mode Download (Heimdall)	Резервное копирование невозможно в режиме Download (Heimdall)
+Sauvegarde impossible en mode {mode_label}	Резервное копирование невозможно в режиме {mode_label}
+Sauvegarde incomplète ({n} octets au lieu de {expected})	Неполная резервная копия ({n} байт вместо {expected})
+Sauvegarde incomplète : le flashage est annulé et rien n'a été modifié. Vérifiez l'autorisation root (Magisk) puis réessayez.	Неполная резервная копия: прошивка отменена, ничего не изменено. Проверьте права root (Magisk) и повторите попытку.
+Sauvegarde indisponible avec Heimdall : désactivez-la pour flasher.	Резервное копирование недоступно с Heimdall: отключите его для прошивки.
+Sauvegarde inutile	Копия не нужна
+Sauvegarder la partition actuelle	Сохранить текущий раздел
+Secteur	Сектор
+Serial read failed on {} (erreur port)	Ошибка чтения из {} (ошибка порта)
+Serial read failed on {} (port fermé par le téléphone)	Ошибка чтения из {} (порт закрыт телефоном)
+Serial read failed on {} ({e})	Ошибка чтения из {} ({e})
+Serial read timeout on {}, got {}/{}	Тайм-аут чтения из {}, получено {}/{}
+Serial write failed on {} (port déconnecté)	Ошибка записи в {} (порт отключён)
+Serial write failed on {} ({e})	Ошибка записи в {} ({e})
+Serial write returned 0 on {}	Запись в {} вернула 0
+Serial write timeout on {}	Тайм-аут записи в {}
+Session closed after error	Сессия закрыта после ошибки
+Short read from archive	Короткое чтение из архива
+Signature 3D	3D-подпись
+Skip (no PIT match): {}	Пропуск (нет совпадения в PIT): {}
+Slot actif	Активный слот
+Slot actif inattendu : {slot_now} (attendu : {})	Неожиданный активный слот: {slot_now} (ожидался: {})
+Slot {}	Слот {}
+Sortie Dump PIT	Папка для Dump PIT
+Sortie audio	Аудиовыход
+Souris : cliquez et faites glisser directement dans la fenêtre du miroir.	Мышь: нажмите и перетаскивайте прямо в окне зеркала.
+Start	Старт
+Start Flash	Начать прошивку
+Station	Станция
+Statut	Статус
+Stockage	Хранилище
+Stockage interne	Внутреннее хранилище
+Stop	Стоп
+Stopped by user	Остановлено пользователем
+Stopped — session closed	Остановлено — сессия закрыта
+Success	Успешно
+Support Heimdall : non détecté	Поддержка Heimdall: не обнаружена
+Surchauffe	Перегрев
+Surtension	Перенапряжение
+Système	Система
+Système & sécurité	Система и безопасность
+Système ({})	Система ({})
+Sécurité {}	Безопасность {}
+Sélectionnez un ou plusieurs fichiers .apk dans la liste de gauche.	Выберите один или несколько файлов .apk в списке слева.
+Sélectionnez une image .img valide (boot, recovery, vendor, etc.).	Выберите корректный образ .img (boot, recovery, vendor и т. д.).
+Sélectionnez une image valide.	Выберите корректный образ.
+Série {}	Серийный номер {}
+Tactile simulé	Имитация касаний
+Taille	Размер
+Taille compatible avec la partition	Размер соответствует разделу
+Taille de bloc LZ4 invalide	Недопустимый размер блока LZ4
+Taille de bloc LZ4 tronquée	Усечённый размер блока LZ4
+Taille de l'image différente de la partition	Размер образа отличается от раздела
+Taille de la partition non vérifiée	Размер раздела не проверен
+Technologie	Технология
+Temps de fonctionnement	Время работы
+Température	Температура
+Température ambiante	Температура окружающей среды
+Température de couleur (avant)	Цветовая температура (передняя)
+Tension	Напряжение
+Tension max de charge	Макс. напряжение зарядки
+Terminé	Готово
+Thread de copie interrompu.	Поток копирования прерван.
+Thème clair	Светлая тема
+Thème sombre	Тёмная тема
+Toujours au-dessus	Всегда поверх
+Tout ({})	Все ({})
+Tout sélectionner	Выбрать все
+Toutes les données de « {package} » seront supprimées : comptes, réglages et fichiers internes. Le cache est inclus. Cette action est irréversible.	Все данные «{package}» будут удалены: учётные записи, настройки и внутренние файлы. Кэш также удаляется. Это действие необратимо.
+Toutes les propriétés système	Все системные свойства
+Traitement	Обработка
+Travail en cours…	Выполняется…
+Trop froide	Слишком холодный
+Type	Тип
+Type de build	Тип сборки
+Téléchargements	Загрузки
+Télécharger PIT	Скачать PIT
+Télécharger le PIT	Скачать PIT
+Téléphone	Телефон
+Téléphone Samsung	Телефон Samsung
+Téléphone Samsung détecté en mode Download par Heimdall. L'écriture se fait directement via USB ; le diagnostic Android et la sauvegarde ne sont pas disponibles dans ce mode.	Телефон Samsung обнаружен в режиме Download через Heimdall. Запись выполняется напрямую по USB; диагностика Android и резервное копирование в этом режиме недоступны.
+Téléphone Samsung en mode Download (Heimdall). Ouvrez l'onglet Flashage pour écrire une partition.	Телефон Samsung в режиме Download (Heimdall). Откройте вкладку «Прошивка», чтобы записать раздел.
+Téléphone connecté en ADB	Телефон подключён по ADB
+Téléphone déjà en mode bootloader	Телефон уже в режиме загрузчика
+Téléphone démarré dans Android	Телефон загружен в Android
+Téléphone détecté en ADB	Телефон обнаружен по ADB
+Téléphone détecté en mode Download	Телефон обнаружен в режиме Download
+Téléphone détecté en mode bootloader (fastboot)	Телефон обнаружен в режиме загрузчика (fastboot)
+Téléphone détecté en mode {}	Телефон обнаружен в режиме {}
+Téléphone en mode Bootloader (Fastboot) : l'installation nécessite Android.	Телефон в режиме Bootloader (Fastboot): для установки требуется Android.
+Téléphone en mode Bootloader (Fastboot) : la fiche technique nécessite Android.	Телефон в режиме Bootloader (Fastboot): сведения об устройстве требуют Android.
+Téléphone en mode Bootloader (Fastboot) : le miroir nécessite Android.	Телефон в режиме Bootloader (Fastboot): для зеркалирования требуется Android.
+Téléphone en mode Bootloader (Fastboot) : les applications ne sont accessibles qu'une fois Android démarré.	Телефон в режиме Bootloader (Fastboot): приложения доступны только после запуска Android.
+Téléphone en mode Bootloader : actions indisponibles.	Телефон в режиме Bootloader: действия недоступны.
+Téléphone en mode Bootloader : le redémarrage ADB n'est pas disponible.	Телефон в режиме Bootloader: перезагрузка через ADB недоступна.
+Téléphone en mode Download (Heimdall)	Телефон в режиме Download (Heimdall)
+Téléphone en mode Download (Heimdall) : actions indisponibles tant qu'Android n'est pas démarré.	Телефон в режиме Download (Heimdall): действия недоступны до запуска Android.
+Téléphone en mode Download (Heimdall) : l'installation nécessite Android.	Телефон в режиме Download (Heimdall): для установки требуется Android.
+Téléphone en mode Download (Heimdall) : la fiche technique nécessite Android.	Телефон в режиме Download (Heimdall): сведения об устройстве требуют Android.
+Téléphone en mode Download (Heimdall) : le miroir nécessite Android.	Телефон в режиме Download (Heimdall): для зеркалирования требуется Android.
+Téléphone en mode Download (Heimdall) : le redémarrage ADB n'est pas disponible.	Телефон в режиме Download (Heimdall): перезагрузка через ADB недоступна.
+Téléphone en mode Download (Heimdall) : les applications ne sont accessibles qu'une fois Android démarré.	Телефон в режиме Download (Heimdall): приложения доступны только после запуска Android.
+Téléphone en mode Recovery (ADB actif) : l'installation nécessite Android.	Телефон в режиме Recovery (ADB активен): для установки требуется Android.
+Téléphone en mode Recovery (ADB actif) : la fiche technique nécessite Android.	Телефон в режиме Recovery (ADB активен): сведения об устройстве требуют Android.
+Téléphone en mode Recovery (ADB actif) : le miroir nécessite Android.	Телефон в режиме Recovery (ADB активен): для зеркалирования требуется Android.
+Téléphone en mode Recovery (ADB actif) : les applications ne sont accessibles qu'une fois Android démarré.	Телефон в режиме Recovery (ADB активен): приложения доступны только после запуска Android.
+Téléphone en mode Recovery : actions indisponibles tant qu'Android n'est pas démarré.	Телефон в режиме Recovery: действия недоступны до запуска Android.
+Téléphone en mode bootloader (fastboot)	Телефон в режиме загрузчика (fastboot)
+Téléphone en mode bootloader. Ouvrez l'onglet Flashage pour flasher une image ou redémarrez dans Android.	Телефон в режиме загрузчика. Откройте вкладку «Прошивка», чтобы прошить образ, или перезагрузитесь в Android.
+Téléphone indisponible ({})	Телефон недоступен ({})
+Téléphone non connecté	Телефон не подключён
+Téléphone non détecté par Heimdall	Телефон не обнаружен Heimdall
+Téléphone non détecté par fastboot après 90 s	Телефон не обнаружен fastboot за 90 с
+Téléphonie	Телефония
+USB accessoire	USB-аксессуар
+USB hôte (OTG)	USB-хост (OTG)
+USB powered	Питание по USB
+Unsupported protocol version	Неподдерживаемая версия протокола
+Utilisateur ({})	Пользователь ({})
+Utilisé	Использовано
+Vecteur de rotation	Вектор вращения
+Vecteur de rotation (jeu)	Игровой вектор вращения
+Vecteur de rotation géomagnétique	Геомагнитный вектор вращения
+Verrouillé	Заблокировано
+Version Android	Версия Android
+Version LZ4 non supportée	Неподдерживаемая версия LZ4
+Version compatible	Совместимая версия
+Version de l'image non vérifiable	Невозможно проверить версию образа
+Version du noyau	Версия ядра
+Version incrémentale	Номер сборки
+Version logicielle	Версия ПО
+Version {}	Версия {}
+Vert (officiel)	Зелёный (официальный)
+Vidage du cache impossible : le téléphone n'est pas rooté et Android refuse pm clear --cache-only.	Не удалось очистить кэш: телефон не рутирован, и Android отклоняет pm clear --cache-only.
+Vider le cache	Очистить кэш
+Vider le cache supprime les fichiers temporaires (root requis sur Android récent). Vider le stockage efface toutes les données de l'application : c'est irréversible. Forcer l'arrêt ferme l'application immédiatement.	Очистка кэша удаляет временные файлы (на новых версиях Android нужны права root). Очистка хранилища удаляет все данные приложения: это необратимо. Принудительная остановка сразу закрывает приложение.
+Vider le stockage	Очистить хранилище
+Vider le stockage ?	Очистить хранилище?
+Vulkan niveau {}	Уровень Vulkan {}
+Vérification de la partition…	Проверка раздела…
+Vérification du support fastboot en cours	Проверка поддержки fastboot
+Vérifie que le téléphone est visible en mode Download. Le résultat s'affiche ci-dessous.	Проверяет, виден ли телефон в режиме Download. Результат появится ниже.
+Vérifier si Heimdall détecte le téléphone en mode Download.	Проверить, обнаруживает ли Heimdall телефон в режиме Download.
+Vérifier à nouveau scrcpy	Проверить scrcpy снова
+Vérifiez que « {partition} » est le nom exact d'une partition de ce téléphone.	Убедитесь, что «{partition}» — точное имя раздела этого телефона.
+Wireless powered	Беспроводное питание
+[code de sortie {}]	[код выхода {}]
+[commande arrêtée par l'utilisateur]	[команда остановлена пользователем]
+[délai dépassé après {} s]	[превышено время ожидания через {} с]
+application arrêtée	приложение остановлено
+application désinstallée	приложение удалено
+cache vidé	кэш очищен
+capteur {} × {} px	сенсор {} × {} px
+cliquez pour réduire	нажмите, чтобы свернуть
+cliquez pour tout afficher	нажмите, чтобы показать всё
+code {}	код {}
+format {} × {} mm	размер {} × {} мм
+niveau API {l} ({})	уровень API {l} ({})
+partition unique	один раздел
+produit {product}	продукт {product}
+produit {product} · fastboot {version}	продукт {product} · fastboot {version}
+réponse inconnue de Heimdall	неизвестный ответ Heimdall
+réponse inconnue de fastboot	неизвестный ответ fastboot
+réussi	успешно
+slot actif {slot_now}	активный слот {slot_now}
+slot actif {}	активный слот {}
+stockage vidé	хранилище очищено
+{:.1} Mo	{:.1} МБ
+{:.2} GB	{:.2} ГБ
+{:.2} Go	{:.2} ГБ
+{d} j {h} h {m} min	{d} д {h} ч {m} мин
+{d} ppp	{d} dpi
+{e} Aucun flash n'a été effectué.	{e} Прошивка не выполнялась.
+{h} h {m} min	{h} ч {m} мин
+{list} Hz (actuel : {} Hz)	{list} Гц (текущая: {} Гц)
+{l} % · débranché	{l} % · не подключено
+{l} % · en charge	{l} % · зарядка
+{mode} (ADB actif)	{mode} (ADB активен)
+{m} min {} s	{m} мин {} с
+{paliers} GHz	{paliers} ГГц
+{partition} · image compatible	{partition} · совместимый образ
+{partition} écrite dans la mémoire	{partition} записан в память
+{partition} écrite dans la mémoire (Heimdall)	{partition} записан в память (Heimdall)
+{side} (id {})	{side} (ID {})
+{title} : terminé.	{title}: завершено.
+{title} : échec.	{title}: ошибка.
+{} ({} types HDR)	{} ({} типов HDR)
+{} GHz	{} ГГц
+{} KB	{} КБ
+{} Ko	{} КБ
+{} MB	{} МБ
+{} Mpx	{} Мп
+{} V ({} mV)	{} В ({} мВ)
+{} cœurs	{} ядер
+{} en cours…	{} выполняется…
+{} impossible pour le moment. {reason}	{} сейчас недоступно. {reason}
+{} mA	{} мА
+{} mAh	{} мА·ч
+{} min	{} мин
+{} min {} s	{} мин {} с
+{} mm	{} мм
+{} nits	{} нит
+{} propriété(s) affichée(s) sur {}	{} свойств показано из {}
+{} sélectionné(s)	{} выбрано
+{} · ADB est actif dans ce mode.	{} · ADB активен в этом режиме.
+{} · Heimdall détecte le téléphone en mode Download.	{} · Heimdall обнаруживает телефон в режиме Download.
+{} · fastboot est pris en charge	{} · fastboot поддерживается
+{} · partition {}	{} · раздел {}
+{} × {} ppp	{} × {} dpi
+« votre_sauvegarde.img »	«ваш_бэкап.img»
+« {partition} » contient des caractères interdits. Utilisez seulement des lettres, des chiffres et _.	«{partition}» содержит недопустимые символы. Используйте только буквы, цифры и _.
+« {pit_path} » n'existe pas. Choisissez un fichier .pit valide ou videz le champ.	«{pit_path}» не существует. Выберите корректный файл .pit или очистите поле.
+À propos	О телефоне
+À propos du téléphone	О телефоне
+À savoir	Полезно знать
+À utiliser seulement si une action précédente a laissé le téléphone en mode Download avec --no-reboot.	Используйте только если предыдущее действие оставило телефон в режиме Download с --no-reboot.
+Échec	Ошибка
+Échec ({}) : {first}	Ошибка ({}): {first}
+Échec de l'écriture : {reason}	Ошибка записи: {reason}
+Échec de l'écriture Heimdall : {reason}	Ошибка записи Heimdall: {reason}
+Échec du boot temporaire : {reason}	Ошибка временной загрузки: {reason}
+Échec du boot temporaire de « {} ». Aucune partition n'a été modifiée. Le téléphone reste en mode bootloader. Vérifiez que l'image est une image boot compatible (boot.img ou recovery.img).	Не удалось выполнить временную загрузку «{}». Ни один раздел не изменён. Телефон остаётся в режиме загрузчика. Убедитесь, что образ подходит для загрузки (boot.img или recovery.img).
+Échec du flashage de {partition} (image « {} »). Le téléphone reste en mode bootloader. Ne débranchez pas le câble. Pour restaurer : fastboot flash {partition} {}	Ошибка прошивки {partition} (образ «{}»). Телефон остаётся в режиме загрузчика. Не отключайте кабель. Для восстановления: fastboot flash {partition} {}
+Échec du flashage de {partition} avec Heimdall (image « {} »). Le téléphone reste en mode Download. Ne débranchez pas le câble. Vérifiez que « {partition} » est un nom de partition PIT valide et que l'image correspond.	Ошибка прошивки {partition} через Heimdall (образ «{}»). Телефон остаётся в режиме Download. Не отключайте кабель. Убедитесь, что «{partition}» — корректное имя раздела PIT и образ ему соответствует.
+Échec {} : {}	Ошибка {}: {}
+Écran	Экран
+Écran PC fermé.	Экран ПК закрыт.
+Écran du téléphone éteint	Экран телефона выключен
+Écran paysage	Альбомная ориентация
+Écran portrait	Портретная ориентация
+Écran tactile	Сенсорный экран
+Écrire sur la carte SD insérée.	Запись на вставленную SD-карту.
+Écrire une image remplace le contenu de la partition choisie. Une image inadaptée ou une coupure USB pendant l'écriture peut empêcher le téléphone de démarrer. Le bootloader doit être déverrouillé.	Запись образа заменяет содержимое выбранного раздела. Неподходящий образ или обрыв USB во время записи может не дать телефону загрузиться. Загрузчик должен быть разблокирован.
+Écrire une partition PIT (et plus) avec Heimdall.	Записать раздел PIT (и другое) через Heimdall.
+Écriture PIT impossible : {e}	Не удалось записать PIT: {e}
+Écriture de l'image	Запись образа
+Écriture de l'image avec Heimdall	Запись образа через Heimdall
+Écriture de {partition} avec Heimdall…	Запись {partition} через Heimdall…
+Écriture de {partition}…	Запись {partition}…
+Écriture impossible : {e}	Не удалось записать: {e}
+État au démarrage : {state}.	Состояние при загрузке: {state}.
+État au démarrage : {}. Déverrouillez le bootloader avant de flasher (le déverrouillage efface toutes les données).	Состояние при загрузке: {}. Разблокируйте загрузчик перед прошивкой (разблокировка удаляет все данные).
+État de la SIM	Состояние SIM
+État du bootloader inconnu	Состояние загрузчика неизвестно
+État réel au démarrage : {state}. Les propriétés système sont masquées par un module (ro.boot.verifiedbootstate = {}, ro.boot.flash.locked = {}).	Фактическое состояние при загрузке: {state}. Системные свойства скрыты модулем (ro.boot.verifiedbootstate = {}, ro.boot.flash.locked = {}).
+Éteindre	Выключить
+Éteindre le téléphone ?	Выключить телефон?
+Éteint	Выключено
+échec	ошибка
+Fermer	Закрыть
+Choisissez la langue d'affichage de l'application.	Выберите язык интерфейса приложения.
+adb ne répond pas (délai dépassé).	adb не отвечает (превышено время ожидания).
+adb a échoué (code {}).	adb завершился с ошибкой (код {}).
+Fastboot / bootloader	Fastboot / загрузчик
+Fastboot utilisateur (userspace)	Пользовательский Fastboot (userspace)
+fastboot n'est pas installé ou ne répond pas sur ce PC.{}	fastboot не установлен или не отвечает на этом ПК.{}
+Fastboot non supporté par cet appareil	Fastboot не поддерживается этим устройством
+Heimdall ne permet pas de démarrer une image temporairement. Choisissez l'action Flasher. Aucune écriture n'a été effectuée.	Heimdall не позволяет временно загрузить образ. Выберите действие «Прошить». Запись не выполнялась.
+Invalid PIT file	Недопустимый файл PIT
+No selected tar members matched PIT	Ни один выбранный элемент TAR не соответствует PIT
+Invalid PIT size	Недопустимый размер PIT
+LZ4 stream ended early	Поток LZ4 завершился раньше времени
+LZ4 content size unknown	Размер содержимого LZ4 неизвестен
+serial write failed	ошибка записи в последовательный порт
+serial read failed	ошибка чтения из последовательного порта
+serial port not open	последовательный порт не открыт
+Flashing {} <- {} (id={}, payload={} bytes, lz4={})	Прошивка {} <- {} (id={}, payload={} байт, lz4={})
+adb introuvable ou en erreur	adb не найден или завершился с ошибкой
+scrcpy n'est pas installé sur ce PC. Installez le paquet « scrcpy » de votre distribution (ex. sudo pacman -S scrcpy, sudo apt install scrcpy, sudo dnf install scrcpy), puis cliquez sur vérifier.	scrcpy не установлен на этом ПК. Установите пакет «scrcpy» из вашего дистрибутива (например, sudo pacman -S scrcpy, sudo apt install scrcpy, sudo dnf install scrcpy), затем нажмите «Проверить».
+Heimdall indisponible	Heimdall недоступен
+Exécutez une commande adb shell sur l'appareil sélectionné.\nExemples : getprop ro.product.model, pm list packages -3, df -h /data	Выполняйте команды adb shell на выбранном устройстве.\nПримеры: getprop ro.product.model, pm list packages -3, df -h /data
+Missing file: {}	Отсутствует файл: {}

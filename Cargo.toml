@@ -1,0 +1,22 @@
+[package]
+name = "android-multitool"
+version = "0.1.0"
+edition = "2021"
+description = "Multi Tool - outil bureau Linux en Rust pour piloter des téléphones Android via adb"
+license = "MIT"
+
+[[bin]]
+name = "multitool"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+egui = "0.38"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

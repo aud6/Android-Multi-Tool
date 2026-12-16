@@ -1,0 +1,874 @@
+\nPIT enregistré : {}	\nPIT saved: {}
+\n… ({rest} caractères tronqués)	\n… ({rest} characters truncated)
+ ({} % de la conception)	 ({}% of design)
+(aucune sortie)	(no output)
+1. Éteignez complètement le téléphone.	1. Turn the phone completely off.
+2. Maintenez Volume Bas + Marche/Arrêt, puis confirmez avec Volume Haut (ou branchez le câble USB en maintenant Volume Bas).	2. Hold Volume Down + Power, then confirm with Volume Up (or connect the USB cable while holding Volume Down).
+3. Branchez le câble USB au PC et attendez la détection du port série (/dev/ttyACM*).	3. Connect the USB cable to the PC and wait for the serial port (/dev/ttyACM*) to be detected.
+3. Branchez le câble USB au PC et attendez la détection.	3. Connect the USB cable to the PC and wait for detection.
+32 bits · {abi}	32-bit · {abi}
+64 bits · {abi}	64-bit · {abi}
+ABIs prises en charge	Supported ABIs
+APPAREIL SÉLECTIONNÉ	SELECTED DEVICE
+APPAREILS	DEVICES
+Abonnements SIM	SIM subscriptions
+Absente	Absent
+Acceptez la demande « Autoriser le débogage USB » sur le téléphone ou rebranchez le câble.	Accept the “Allow USB debugging” request on the phone or reconnect the cable.
+Acceptez la demande « Autoriser le débogage USB » sur le téléphone.	Accept the “Allow USB debugging” request on the phone.
+Accueil	Home
+Accès radio	Radio access
+Accès refusé	Access denied
+Accélération linéaire	Linear acceleration
+Accéléromètre	Accelerometer
+Actif (Enforcing)	Active (Enforcing)
+Action Heimdall	Heimdall action
+Action et partition	Action and partition
+Activité	Activity
+Activé	Enabled
+Activé ({})	Enabled ({})
+Activée	Enabled
+Actualiser	Refresh
+Actualiser la détection	Refresh detection
+Actualiser la liste	Refresh list
+Actualiser la liste des applications	Refresh app list
+Actualiser le diagnostic	Refresh diagnostics
+Actualiser le dossier	Refresh folder
+Affiche la version et les informations de Heimdall. Aucun appareil n'est modifié.	Shows Heimdall version and information. No device is modified.
+Afficher la version et les informations de Heimdall.	Show Heimdall version and information.
+Afficher les informations	Show information
+Afficher les partitions du téléphone ou d'un fichier PIT.	Show phone partitions or a PIT file.
+Affichez et contrôlez le téléphone sur le PC avec scrcpy.	View and control the phone on the PC with scrcpy.
+Affichez l'écran du téléphone dans une fenêtre sur le PC et contrôlez-le à la souris et au clavier.	Display the phone screen in a window on the PC and control it with mouse and keyboard.
+Ajoutez au moins un fichier BL, AP, CP, CSC ou USERDATA.	Add at least one BL, AP, CP, CSC or USERDATA file.
+Alimentation	Power
+Analyse de l'image en cours	Analyzing image
+Analyse de l'image…	Analyzing image…
+Angle de charnière	Hinge angle
+Annuler	Cancel
+Appareil	Device
+Appareil : {t}	Device: {t}
+Appareil : {} ({})	Device: {} ({})
+Appareil détecté	Device detected
+Appareil hors ligne : rebranchez le câble USB.	Device offline: reconnect the USB cable.
+Appareil indisponible pour le moment.	Device unavailable for now.
+Appareil photo	Camera
+Appels	Calls
+Application système	System app
+Application système : la désinstallation n'est pas proposée.	System app: uninstalling is not available.
+Application utilisateur	User app
+Arrière	Rear
+Arrêt demandé…	Stop requested…
+Arrêter	Stop
+Arrêter le miroir	Stop mirroring
+Arrêté	Stopped
+Attente du téléphone (jusqu'à 3 min)…	Waiting for phone (up to 3 min)…
+Aucun appareil	No device
+Aucun appareil connecté	No device connected
+Aucun appareil connecté : actions indisponibles.	No device connected: actions unavailable.
+Aucun appareil connecté : branchez un téléphone pour installer.	No device connected: connect a phone to install.
+Aucun appareil connecté.	No device connected.
+Aucun appareil connecté. Branchez un téléphone pour gérer ses applications.	No device connected. Connect a phone to manage its apps.
+Aucun appareil n'est détecté en mode Download par Heimdall. Si le téléphone est déjà en mode Download et reste absent après actualisation, il n'est pas supporté par Heimdall (ou les droits USB Samsung manquent).	Heimdall detects no device in Download mode. If the phone is already in Download mode and remains absent after refreshing, it is not supported by Heimdall (or Samsung USB permissions are missing).
+Aucun archive TAR sélectionnée. Cocher un slot BL/AP/CP/CSC/USERDATA avec un fichier .tar, .tar.md5 ou .md5 pour choisir les membres à écrire.	No TAR archive selected. Check a BL/AP/CP/CSC/USERDATA slot with a .tar, .tar.md5 or .md5 file to choose which members to write.
+Aucun capteur détecté.	No sensor detected.
+Aucun dossier ni fichier .apk dans ce dossier.	No folder or .apk file in this folder.
+Aucun dossier ni fichier .img dans ce dossier.	No folder or .img file in this folder.
+Aucun dossier ni fichier Odin (.tar.md5, .tar, .md5, .img, .bin, .lz4, .pit) dans ce dossier.	No folder or Odin file (.tar.md5, .tar, .md5, .img, .bin, .lz4, .pit) in this folder.
+Aucun dossier, fichier .img ou .pit dans ce dossier.	No folder, .img or .pit file in this folder.
+Aucun membre TAR sélectionné pour {}.	No TAR member selected for {}.
+Aucun port	No port
+Aucun port /dev/ttyACM* ou /dev/ttyUSB* n'est présent. Si le téléphone est en mode Download et reste absent après actualisation, vérifiez le pilote cdc_acm et les droits d'accès au port série.	No /dev/ttyACM* or /dev/ttyUSB* port is present. If the phone is in Download mode and remains absent after refreshing, check the cdc_acm driver and serial port access permissions.
+Aucun port Odin sélectionné.	No Odin port selected.
+Aucun redémarrage demandé	No reboot requested
+Aucun téléphone connecté	No phone connected
+Aucun téléphone connecté : branchez un appareil pour lancer le miroir.	No phone connected: connect a device to start mirroring.
+Aucun téléphone connecté : branchez un appareil pour lire sa fiche technique.	No phone connected: connect a device to read its specs.
+Aucun téléphone connecté. Branchez-le en USB avec le débogage USB activé.	No phone connected. Connect it via USB with USB debugging enabled.
+Aucun téléphone détecté. Branchez un appareil en USB avec le débogage USB activé.	No phone detected. Connect a device via USB with USB debugging enabled.
+Aucun téléphone sélectionné	No phone selected
+Aucune	None
+Aucune activité pour le moment.	No activity yet.
+Aucune application ne correspond à la recherche.	No app matches the search.
+Aucune application sélectionnée	No app selected
+Aucune application trouvée.	No app found.
+Aucune caméra détectée.	No camera detected.
+Aucune image sélectionnée	No image selected
+Aucune image sélectionnée. Choisissez un fichier .img dans la liste de gauche.	No image selected. Choose an .img file in the left list.
+Aucune partition modifiée	No partition modified
+Aucune table de partitions. Dump PIT pour l'afficher, ou Start Flash pour la lire depuis le téléphone.	No partition table. Dump PIT to display it, or Start Flash to read it from the phone.
+Audio faible latence	Low-latency audio
+Audio professionnel	Pro audio
+Autoriser la rétrogradation	Allow downgrade
+Avant	Front
+Baromètre	Barometer
+Batterie	Battery
+Batterie {} %	Battery {}%
+Bloc LZ4 invalide	Invalid LZ4 block
+Bloc LZ4 tronqué (copie littérale)	Truncated LZ4 block (literal copy)
+Bloc LZ4 tronqué (littéraux)	Truncated LZ4 block (literals)
+Bloc LZ4 tronqué (longueur match)	Truncated LZ4 block (match length)
+Bloc LZ4 tronqué (offset)	Truncated LZ4 block (offset)
+Bloc LZ4 trop grand	LZ4 block too large
+Blocs	Blocks
+Bloquée réseau	Network locked
+Bonne	Good
+Boot temporaire	Temporary boot
+Boot temporaire (sans écriture)	Temporary boot (no write)
+Boot temporaire en cours…	Temporary boot in progress…
+Boot temporaire indisponible avec Heimdall	Temporary boot unavailable with Heimdall
+Boot temporaire indisponible dans Android	Temporary boot unavailable in Android
+Boot temporaire prêt	Temporary boot ready
+Boot temporaire terminé : le téléphone démarre sur « {} » sans modifier la mémoire. Un redémarrage normal restaure le système installé.	Temporary boot complete: the phone starts on “{}” without modifying storage. A normal reboot restores the installed system.
+Boot temporaire terminé.	Temporary boot complete.
+Bootloader déverrouillé	Bootloader unlocked
+Bootloader déverrouillé · {slot_detail}	Bootloader unlocked · {slot_detail}
+Bootloader déverrouillé · {slot_detail} · cible {partition}	Bootloader unlocked · {slot_detail} · target {partition}
+Bootloader non vérifié	Bootloader unverified
+Bootloader verrouillé	Bootloader locked
+Bootloader verrouillé (unlocked: {unlocked})	Bootloader locked (unlocked: {unlocked})
+Bootloader verrouillé ou état illisible	Bootloader locked or state unreadable
+Bootloader verrouillé ou état non confirmé : le flashage est annulé. Le téléphone redémarre normalement.	Bootloader locked or state unconfirmed: flashing is cancelled. The phone reboots normally.
+Bootloader à confirmer	Bootloader to confirm
+Boussole	Compass
+Boîte à outils Android	Android toolbox
+Branchez un téléphone en USB avec le débogage USB activé, puis choisissez-le dans la liste à gauche.	Connect a phone via USB with USB debugging enabled, then select it in the left list.
+Branchez un téléphone en USB, activez le débogage USB dans les options pour développeurs, puis autorisez ce PC sur le téléphone.	Connect a phone via USB, enable USB debugging in developer options, then allow this PC on the phone.
+Branchez-le en USB avec le débogage USB activé, ou démarrez-le en mode bootloader.	Connect it via USB with USB debugging enabled, or start it in bootloader mode.
+Build affiché	Displayed build
+Caméra (toutes)	Camera (all)
+Caméra : RAW	Camera: RAW
+Caméra : capteur manuel	Camera: manual sensor
+Caméra : niveau complet	Camera: full level
+Caméra : post-traitement manuel	Camera: manual post-processing
+Caméra avant	Front camera
+Caméras ({})	Cameras ({})
+Capacité de conception	Design capacity
+Capacité max actuelle	Current max capacity
+Capteur OEM 13	OEM sensor 13
+Capteur SAR	SAR sensor
+Capteur de lumière	Light sensor
+Capteur de proximité	Proximity sensor
+Capteur non-UI	Non-UI sensor
+Capteurs ({})	Sensors ({})
+Capteurs haute précision	High-precision sensors
+Captures par jointures	Joint captures
+Caractéristiques	Specifications
+Carte	Card
+Carte SD ciblée (--tflash)	Target SD card (--tflash)
+Ce fichier est une archive ZIP, pas une image .img.	This file is a ZIP archive, not an .img image.
+Ce n'est pas un fichier.	This is not a file.
+Ce n'est pas une frame LZ4	This is not an LZ4 frame
+Ce téléphone Samsung ne prend pas en charge fastboot : il utilise le mode Download (Odin / Heimdall). Redémarrez-le en mode Download et ouvrez l'onglet Heimdall.	This Samsung phone does not support fastboot: it uses Download mode (Odin / Heimdall). Reboot it in Download mode and open the Heimdall tab.
+Ces options sont ajoutées à la commande heimdall flash. --repartition exige un fichier PIT.	These options are added to the heimdall flash command. --repartition requires a PIT file.
+Cette catégorie fonctionne seulement quand un téléphone Samsung est en mode Download et qu'un port série Odin est détecté sur le PC.	This category works only when a Samsung phone is in Download mode and an Odin serial port is detected on the PC.
+Cette catégorie fonctionne seulement quand un téléphone Samsung est en mode Download et que Heimdall le détecte.	This category works only when a Samsung phone is in Download mode and Heimdall detects it.
+Cette image est de type « {} ». Le boot temporaire attend une image boot Android (boot.img ou recovery.img, magic ANDROID!).	This image is of type “{}”. Temporary boot expects a boot Android image (boot.img or recovery.img, magic ANDROID!).
+Cette opération remplace le contenu de la partition choisie. Si l'image est mauvaise ou si le câble est débranché pendant l'écriture, le téléphone peut ne plus démarrer.	This operation replaces the content of the chosen partition. If the image is bad or the cable is disconnected during writing, the phone may no longer boot.
+Chargée	Charged
+Checksum bloc LZ4 tronqué	Truncated LZ4 block checksum
+Checksum contenu LZ4 tronqué	Truncated LZ4 content checksum
+Chemin de port invalide	Invalid port path
+Chemin du fichier .pit (optionnel)	.pit file path (optional)
+Chemin du fichier .pit (vide = PIT du téléphone)	.pit file path (empty = phone PIT)
+Choisir un APK	Choose an APK
+Choisir un fichier Odin	Choose an Odin file
+Choisir une image	Choose an image
+Choisissez la partition PIT à écrire	Choose the PIT partition to write
+Choisissez la partition à écrire	Choose the partition to write
+Choisissez le mode dans lequel redémarrer le téléphone.	Choose the mode to reboot the phone into.
+Choisissez un fichier .img dans la liste de gauche.	Choose an .img file in the left list.
+Choisissez un fichier .pit avant d'activer --repartition.	Choose a .pit file before enabling --repartition.
+Choisissez un fichier pour {}.	Choose a file for {}.
+Choisissez une application dans la liste de gauche pour voir ses informations et la gérer.	Choose an app in the left list to view its information and manage it.
+Choisissez une partition à écrire (ex. boot, recovery, vendor).	Choose a partition to write (e.g. boot, recovery, vendor).
+Clavier : tapez directement ; Alt+← et Alt+→ pour Retour et Accueil.	Keyboard: type directly; Alt+← and Alt+→ for Back and Home.
+Cliquez sur Actualiser pour lire la fiche technique.	Click Refresh to read the specifications.
+Cochez PIT et choisissez un fichier .pit.	Check PIT and choose a .pit file.
+Code de sortie : {}	Exit code: {}
+Coins arrondis	Rounded corners
+Commande adb shell…	adb shell command…
+Commande arrêtée.	Command stopped.
+Commande envoyée : {}	Command sent: {}
+Commandes et astuces	Commands and tips
+Comment passer en mode Download	How to enter Download mode
+Compteur de charge	Charge counter
+Compteur de pas	Step counter
+Configuration du port série impossible ({e})	Cannot configure serial port ({e})
+Confirmer	Confirm
+Confirmer ?	Confirm?
+Connectivité & réseaux	Connectivity & networks
+Connecté	Connected
+Console ADB	ADB console
+Contrôle de la compatibilité fastboot de l'appareil.	Checks the device's fastboot compatibility.
+Contrôles Heimdall	Heimdall checks
+Contrôles avant opération	Pre-operation checks
+Contrôles dans le bootloader	Bootloader checks
+Copie {partition} avant le flashage	Back up {partition} before flashing
+Correctif	Patch
+Correctif de sécurité	Security patch
+Correctif {} · Android {}	Patch {} · Android {}
+Couper l'alimentation	Power off
+Courant max de charge	Max charging current
+Ctrl+Shift+V : coller le texte du PC dans le téléphone.	Ctrl+Shift+V: paste text from the PC to the phone.
+Cœurs	Cores
+Date de compilation	Build date
+Densité	Density
+Diagnostic du téléphone en cours	Phone diagnostics in progress
+Diagnostic impossible	Diagnostics unavailable
+Diagnostic limité avec Heimdall	Limited diagnostics with Heimdall
+Diagnostic limité en mode Recovery	Limited diagnostics in Recovery mode
+Disponible	Available
+Données mobiles	Mobile data
+Dossier	Folder
+Dossier des sauvegardes : {}	Backup folder: {}
+Dossier parent	Parent folder
+Double tap (dos)	Double tap (back)
+Débogage USB à autoriser	USB debugging to authorize
+Débogueur (debuggable)	Debugger (debuggable)
+Décharge	Discharging
+Découpe en haut ({t} px)	Top cutout ({t} px)
+Défaillance	Failure
+Définition	Resolution
+Délai dépassé pendant la lecture de la partition.	Timed out while reading the partition.
+Démarrage temporaire de l'image	Temporary image boot
+Démarrage vérifié	Verified boot
+Démarrage…	Starting…
+Démarrer	Start
+Démarrer en mode Bootloader ?	Reboot to Bootloader?
+Démarrer en mode Download ?	Reboot to Download mode?
+Démarrer en mode Fastbootd ?	Reboot to Fastbootd?
+Démarrer en mode Recovery ?	Reboot to Recovery?
+Démarrer temporairement	Boot temporarily
+Démarrer temporairement cette image ?	Boot this image temporarily?
+Désactivez la sauvegarde automatique pour flasher sans copie de secours, ou démarrez dans Android pour sauvegarder la partition.	Disable automatic backup to flash without a backup copy, or boot into Android to back up the partition.
+Désactivé	Disabled
+Désactivée	Disabled
+Désinstaller	Uninstall
+Désinstaller l'application ?	Uninstall the app?
+Détecter	Detect
+Détecteur d'ascenseur	Elevator detector
+Détecteur d'inclinaison	Tilt detector
+Détecteur de pas	Step detector
+Détection d'appel	Call detection
+Détection d'immobilité	Stillness detection
+Détection de grande zone	Large-area detection
+Détection de main	Hand detection
+Détection de mouvement	Motion detection
+Détection du téléphone avec Heimdall…	Detecting phone with Heimdall…
+Détection du téléphone en mode Download	Detecting phone in Download mode
+Détection en poche	Pocket detection
+Déverrouillé	Unlocked
+EFS clear activé : les données EFS seront effacées. Risque élevé de perte IMEI / réseau.	EFS clear enabled: EFS data will be erased. High risk of IMEI / network loss.
+Effacer	Clear
+Effacer EFS pendant le flash (risque élevé)	Clear EFS during flash (high risk)
+Effacer la recherche	Clear search
+Empreinte du build	Build fingerprint
+En cas d'échec, aucune copie de la partition ne sera disponible pour restaurer le téléphone.	If flashing fails, no partition backup will be available to restore the phone.
+En charge	Charging
+En cours…	In progress…
+En-tête LZ4 tronqué	Truncated LZ4 header
+En-tête boot	Boot header
+En-tête boot illisible : taille de noyau nulle.	Unreadable boot header: kernel size is zero.
+En-tête de bloc LZ4 tronqué	Truncated LZ4 block header
+Encoche	Notch
+Enregistrer le fichier PIT du téléphone sur le PC.	Save the phone's PIT file to the PC.
+Envoi de l'image pour un boot temporaire…	Sending image for temporary boot…
+Envoi de la commande de redémarrage…	Sending reboot command…
+Envoyer	Send
+Erreur	Error
+Erreur de lecture	Read error
+Espace total	Total space
+Extinction de l'écran	Screen off
+Exécutez des commandes adb shell sur l'appareil.	Run adb shell commands on the device.
+Exécution…	Running…
+FICHIER APK	APK FILE
+FeliCa (NFC Japon)	FeliCa (Japan NFC)
+Fermer l'écran PC	Close PC screen
+Fermer la fenêtre du miroir arrête scrcpy.	Closing the mirror window stops scrcpy.
+Fermer écran PC	Close PC screen
+Fiche technique complète de l'appareil sélectionné.	Full technical specs of the selected device.
+Fiche technique complète du téléphone	Full phone technical specs
+Fichier	File
+Fichier .pit…	.pit file…
+Fichier PIT (optionnel)	PIT file (optional)
+Fichier PIT introuvable	PIT file not found
+Fichier PIT introuvable : {}	PIT file not found: {}
+Fichier PIT requis pour repartitionner	PIT file required to repartition
+Fichier PIT · {}	PIT file · {}
+Fichier illisible : {e}	Unreadable file: {e}
+Fichier introuvable : {raw}	File not found: {raw}
+Fichier trop petit pour être une image.	File is too small to be an image.
+File d'installation	Install queue
+Filtrer les propriétés…	Filter properties…
+Flashage	Flashing
+Flashage (écriture)	Flashing (write)
+Flashage Heimdall (mode Download)	Heimdall flashing (Download mode)
+Flashage Heimdall en cours…	Heimdall flashing in progress…
+Flashage Heimdall terminé : le téléphone a redémarré dans Android.	Heimdall flashing complete: the phone rebooted into Android.
+Flashage Heimdall terminé.	Heimdall flashing complete.
+Flashage Heimdall terminé. Le téléphone reste en mode Download.	Heimdall flashing complete. The phone remains in Download mode.
+Flashage Heimdall terminé. Le téléphone répond en ADB mais Android n'a pas encore fini de démarrer.	Heimdall flashing complete. The phone responds to ADB, but Android has not finished booting yet.
+Flashage Samsung en mode Download (protocole Odin / LOKE) : firmware BL, AP, CP, CSC et USERDATA.	Samsung flashing in Download mode (Odin / LOKE protocol): BL, AP, CP, CSC and USERDATA firmware.
+Flashage Samsung en mode Download : disponible seulement si Heimdall détecte le téléphone.	Samsung flashing in Download mode: available only when Heimdall detects the phone.
+Flashage avec Heimdall	Flashing with Heimdall
+Flashage en cours…	Flashing in progress…
+Flashage fastboot non supporté	fastboot flashing not supported
+Flashage indisponible dans Android	Flashing unavailable in Android
+Flashage indisponible en mode {}	Flashing unavailable in {} mode
+Flashage terminé : le téléphone a redémarré dans Android.	Flashing complete: the phone rebooted into Android.
+Flashage terminé.	Flashing complete.
+Flashage terminé. Le téléphone répond en ADB mais Android n'a pas encore fini de démarrer.	Flashing complete. The phone responds to ADB, but Android has not finished booting yet.
+Flasher	Flash
+Flasher PIT	Flash PIT
+Flasher ce fichier PIT ?	Flash this PIT file?
+Flasher cette image ?	Flash this image?
+Flasher {partition}	Flash {partition}
+Flasher {partition} (Heimdall)	Flash {partition} (Heimdall)
+Flashez une partition en mode Recovery ou Fastboot, avec contrôles de sécurité.	Flash a partition in Recovery or Fastboot mode, with safety checks.
+Fonction Heimdall	Heimdall function
+Fonctionnalités déclarées ({})	Declared features ({})
+Forcer l'arrêt	Force stop
+Format d'image	Image format
+Formulaire réinitialisé.	Form reset.
+Fréquence cardiaque	Heart rate
+Fréquence maximale	Max frequency
+Fuseau horaire	Time zone
+Geste de prise en main	Pickup gesture
+Gravité	Gravity
+Gyroscope non calibré	Uncalibrated gyroscope
+Gérez les applications installées sur le téléphone.	Manage apps installed on the phone.
+Gérez votre téléphone Android depuis le PC.	Manage your Android phone from the PC.
+Hors ligne	Offline
+Humidité relative	Relative humidity
+Identité & construction	Identity & build
+Image : Android {img_major} · Téléphone : Android {dev_major}. Le téléphone ne démarrerait probablement pas.	Image: Android {img_major} · Phone: Android {dev_major}. The phone would probably not boot.
+Image : correctif {} · Téléphone : correctif {}. Cette image ne correspond pas à la version installée : le téléphone peut ne plus démarrer.	Image: patch {} · Phone: patch {}. This image does not match the installed version: the phone may no longer boot.
+Image binaire brute	Raw binary image
+Image boot Android	Android boot image
+Image boot pour une autre partition	Boot image for another partition
+Image d'une autre version d'Android	Image from another Android version
+Image d'une autre version du système	Image from another system version
+Image envoyée : le téléphone démarre dessus temporairement	Image sent: the phone is booting from it temporarily
+Image incompatible avec la partition	Image incompatible with the partition
+Image incompatible avec vendor_boot	Image incompatible with vendor_boot
+Image invalide	Invalid image
+Image non démarrable en boot temporaire	Image cannot boot temporarily
+Image sparse Android	Android sparse image
+Image sélectionnée	Selected image
+Image trop grande pour la partition	Image too large for the partition
+Image valide	Valid image
+Image vbmeta (AVB)	vbmeta image (AVB)
+Image vendor_boot	vendor_boot image
+Image {} · partition {} {}. L'image est écrite telle quelle.	Image {} · partition {} {}. The image is written as-is.
+Impossible d'ouvrir l'archive : {e}	Cannot open archive: {e}
+Impossible d'ouvrir {path} ({e}). Vérifiez le mode Download et les droits sur le port série.	Cannot open {path} ({e}). Check Download mode and permissions on the serial port.
+Impossible d'écrire le fichier PIT : {e}	Cannot write PIT file: {e}
+Impossible de créer le dossier de sauvegarde : {e}	Cannot create backup folder: {e}
+Impossible de créer « {} » : {e}	Cannot create "{}": {e}
+Impossible de lancer adb : {e}	Cannot launch adb: {e}
+Impossible de lancer scrcpy : {e}	Cannot launch scrcpy: {e}
+Impossible de lancer « {program} » : {e}. Installez adb (android-tools / platform-tools).	Cannot launch "{program}": {e}. Install adb (android-tools / platform-tools).
+Impossible de lancer « {program} » : {e}. Installez fastboot (android-tools / platform-tools).	Cannot launch "{program}": {e}. Install fastboot (android-tools / platform-tools).
+Impossible de lire androidboot.verifiedbootstate dans /proc/cmdline.	Cannot read androidboot.verifiedbootstate from /proc/cmdline.
+Impossible de lire ce dossier : {e}	Cannot read this folder: {e}
+Impossible de lire l'état du téléphone.	Cannot read phone state.
+Impossible de lire la fiche technique	Cannot read device specs
+Impossible de lire la liste des applications.	Cannot read app list.
+Impossible de lire les applications	Cannot read applications
+Impossible de lire les informations du téléphone.	Cannot read phone information.
+Impossible de vérifier le support fastboot en mode Recovery. Démarrez le téléphone en mode Bootloader pour flasher.	Cannot check fastboot support in Recovery mode. Boot the phone into Bootloader mode to flash.
+Imprimer PIT	Print PIT
+Imprimer le PIT	Print the PIT
+Inclure ce slot dans le flash	Include this slot in the flash
+Inclure le fichier PIT	Include the PIT file
+Inconnu	Unknown
+Inconnue	Unknown
+Indisponible avec Heimdall	Unavailable with Heimdall
+Indisponible avec Heimdall : désactivez la sauvegarde	Unavailable with Heimdall: disable backup
+Infos	Info
+Infrarouge	Infrared
+Infrarouge (télécommande)	Infrared (remote control)
+Installation de {} APK…	Installing {} APK(s)…
+Installation en cours…	Installation in progress…
+Installation terminée : {ok} APK installé(s)	Installation complete: {ok} APK installed
+Installation terminée : {ok} réussi(s), {fail} échec(s)	Installation complete: {ok} succeeded, {fail} failed
+Installation…	Installing…
+Installer	Install
+Installer ({n})	Install ({n})
+Installez des applications sur l'appareil sélectionné.	Install apps on the selected device.
+Jamais	Never
+Jaune (clé personnalisée)	Yellow (custom key)
+Je comprends les risques	I understand the risks
+Je veux démarrer temporairement cette image.	I want to temporarily boot this image.
+Je veux flasher cette image sur ce téléphone.	I want to flash this image onto this phone.
+Journal Heimdall	Heimdall log
+Journal fastboot	fastboot log
+Journal scrcpy	scrcpy log
+L'appareil n'est pas prêt (débogage USB non autorisé ?).	The device is not ready (USB debugging not authorized?).
+L'application « {package} » et toutes ses données seront supprimées du téléphone.	The app "{package}" and all its data will be deleted from the phone.
+L'image a été écrite avec Heimdall mais le téléphone n'a pas répondu dans les 3 minutes. Attendez encore un peu ou redémarrez-le manuellement. Si besoin, reflashez {partition} avec Heimdall.	The image was written with Heimdall, but the phone did not respond within 3 minutes. Wait a little longer or restart it manually. If needed, reflash {partition} with Heimdall.
+L'image est écrite mais le téléphone n'a pas redémarré. Maintenez Marche/Arrêt pour l'éteindre puis rallumez-le. En cas de problème, flashez la sauvegarde : fastboot flash {partition} « {} »	The image is written, but the phone did not restart. Hold Power to turn it off, then turn it back on. If there is a problem, flash the backup: fastboot flash {partition} "{}"
+L'image est écrite mais le téléphone n'a pas répondu dans les 3 minutes. Attendez encore un peu. S'il ne démarre pas, maintenez Volume bas + Marche/Arrêt pour entrer dans le bootloader, puis restaurez : fastboot flash {partition} « {} »	The image is written, but the phone did not respond within 3 minutes. Wait a little longer. If it does not boot, hold Volume Down + Power to enter the bootloader, then restore: fastboot flash {partition} "{}"
+L'image sera écrite sur la carte SD insérée, pas sur la mémoire interne.	The image will be written to the inserted SD card, not to internal storage.
+L'image sélectionnée est une image boot Android. Elle doit être écrite sur boot, init_boot ou recovery, pas sur {partition}.	The selected image is an Android boot image. It must be written to boot, init_boot or recovery, not to {partition}.
+L'écriture sur {partition} est bloquée par sécurité (risque de brick ou de perte de données). Choisissez boot, recovery, vendor, etc.	Writing to {partition} is blocked for safety (risk of bricking or data loss). Choose boot, recovery, vendor, etc.
+L'état sera vérifié dans fastboot (unlocked: yes) avant l'écriture.	The state will be checked in fastboot (unlocked: yes) before writing.
+LOGICIEL ({})	SOFTWARE ({})
+La batterie et la version Android ne sont pas lisibles en Recovery. Le bootloader sera contrôlé dans fastboot avant l'écriture. La sauvegarde nécessite Android ou doit être désactivée.	Battery and Android version cannot be read in Recovery. The bootloader will be checked in fastboot before writing. Backup requires Android or must be disabled.
+La commande de redémarrage a échoué	The reboot command failed
+La fenêtre du miroir reste devant les autres fenêtres	The mirror window stays on top of other windows
+La fenêtre du miroir s'est fermée{suffix}.	The mirror window closed{suffix}.
+La lecture de la partition est vide (root refusé ou partition introuvable).	The partition read is empty (root denied or partition not found).
+La partition vendor_boot attend une image avec l'en-tête VNDRBOOT.	The vendor_boot partition expects an image with the VNDRBOOT header.
+La partition {partition} actuelle sera copiée dans {} avant le flashage.	The current {partition} partition will be copied to {} before flashing.
+La partition {partition} attend une image boot Android (magic ANDROID!). L'image sélectionnée est de type « {} ».	The {partition} partition expects an Android boot image (ANDROID! magic). The selected image is of type "{}".
+La partition « {partition} » est invalide ou bloquée par sécurité. Aucune écriture n'a été effectuée.	The partition "{partition}" is invalid or blocked for safety. Nothing was written.
+La résolution est limitée pour réduire la latence. Les options sont appliquées au prochain lancement du miroir.	Resolution is limited to reduce latency. Options are applied the next time the mirror starts.
+La sauvegarde de partition n'est pas disponible avec Heimdall. Désactivez la sauvegarde automatique puis réessayez. Rien n'a été modifié.	Partition backup is not available with Heimdall. Disable automatic backup and try again. Nothing was changed.
+La taille de {partition} n'a pas été lue. Vérifiez que l'image ({}) n'est pas plus grande que cette partition.	The size of {partition} could not be read. Check that the image ({}) is not larger than this partition.
+Laissez vide pour lire le PIT du téléphone connecté. Vous pouvez aussi choisir un fichier .pit dans la liste à gauche.	Leave empty to read the PIT from the connected phone. You can also choose a .pit file in the list on the left.
+Lancer la détection	Start detection
+Lancer le flash Odin ?	Start Odin flash?
+Lancer le miroir	Start mirror
+Langue	Language
+Le boot temporaire envoie l'image au bootloader et démarre dessus sans l'écrire. En cas d'échec, le téléphone reste en mode bootloader et redémarre normalement après un redémarrage.	Temporary boot sends the image to the bootloader and boots from it without writing it. If it fails, the phone stays in bootloader mode and restarts normally after a reboot.
+Le boot temporaire n'écrit rien dans la mémoire du téléphone : aucune sauvegarde n'est nécessaire.	Temporary boot writes nothing to the phone's storage: no backup is needed.
+Le boot temporaire n'écrit rien dans la mémoire du téléphone.	Temporary boot writes nothing to the phone's storage.
+Le correctif de sécurité de l'image ou du téléphone est illisible.	The security patch of the image or phone cannot be read.
+Le fichier PIT du téléphone sera enregistré dans ce fichier.	The phone's PIT file will be saved to this file.
+Le flashage d'une partition PIT, le boot temporaire et la sauvegarde ne sont disponibles que pour un téléphone détecté par Heimdall.	Flashing a PIT partition, temporary boot and backup are only available for a phone detected by Heimdall.
+Le mode Download ne permet pas de lire la version d'Android ni la batterie.	Download mode does not allow reading the Android version or battery level.
+Le redémarrage ADB n'est pas disponible dans ce mode.	ADB reboot is not available in this mode.
+Le slot actif (_a ou _b) est ajouté automatiquement si la partition le prend en charge. Pour une autre partition, tapez son nom exact (ex. recovery_b).	The active slot (_a or _b) is added automatically if the partition supports it. For another partition, type its exact name (e.g. recovery_b).
+Le slot actif a changé ({slot_now} au lieu de {}). Flashage annulé par sécurité ; actualisez le diagnostic et réessayez.	The active slot changed ({slot_now} instead of {}). Flashing cancelled for safety; refresh diagnostics and try again.
+Le tableau de partitions du téléphone sera réécrit. Risque élevé de brick si le PIT ne correspond pas au modèle.	The phone's partition table will be rewritten. High risk of bricking if the PIT does not match the model.
+Le tableau de partitions du téléphone va être réécrit. Un PIT qui ne correspond pas au modèle peut rendre le téléphone inutilisable. Ne débranchez pas le câble.	The phone's partition table will be rewritten. A PIT that does not match the model can make the phone unusable. Do not unplug the cable.
+Le téléphone Samsung redémarre en mode Download. Ce mode sert à flasher avec Odin ou Heimdall. Ne débranchez pas le câble pendant une écriture.	The Samsung phone restarts in Download mode. This mode is used to flash with Odin or Heimdall. Do not unplug the cable while writing.
+Le téléphone démarre sur l'image sans modifier la mémoire. Un redémarrage normal restaure le système installé. Ne débranchez pas le câble pendant l'envoi.	The phone boots from the image without changing storage. A normal restart restores the installed system. Do not unplug the cable while sending.
+Le téléphone démarre temporairement sur l'image choisie. Aucune partition n'est écrite : un redémarrage normal restaure le système installé.	The phone temporarily boots from the chosen image. No partition is written: a normal restart restores the installed system.
+Le téléphone démarrera sur l'image sans écrire aucune partition.	The phone will boot from the image without writing any partition.
+Le téléphone est en mode Bootloader (Fastboot).	The phone is in Bootloader mode (Fastboot).
+Le téléphone est en mode Download (Heimdall) : ADB n'est pas disponible.	The phone is in Download mode (Heimdall): ADB is not available.
+Le téléphone est en mode Recovery : il peut être redémarré dans le bootloader pour flasher. La batterie et la version Android ne sont pas vérifiables dans ce mode.	The phone is in Recovery mode: it can be rebooted into the bootloader to flash. Battery and Android version cannot be checked in this mode.
+Le téléphone est en mode Sideload (envoi d'un paquet).	The phone is in Sideload mode (sending a package).
+Le téléphone est en mode bootloader : le diagnostic complet n'est pas disponible dans ce mode. Revenez dans Android pour un diagnostic complet.	The phone is in bootloader mode: full diagnostics are not available in this mode. Return to Android for full diagnostics.
+Le téléphone est en mode bootloader mais fastboot ne répond pas. Vérifiez le câble USB et les droits USB (udev).	The phone is in bootloader mode but fastboot does not respond. Check the USB cable and USB permissions (udev).
+Le téléphone n'a pas répondu en 3 min	The phone did not respond within 3 min
+Le téléphone n'est pas apparu en mode bootloader. Vérifiez le câble USB et les droits USB (udev) pour fastboot. Aucun flash n'a été effectué.	The phone did not appear in bootloader mode. Check the USB cable and USB permissions (udev) for fastboot. No flash was performed.
+Le téléphone n'est pas détecté en mode Download par Heimdall. Vérifiez le câble USB, le mode Download et les droits USB (udev) pour Samsung. Aucune écriture n'a été effectuée.	The phone is not detected in Download mode by Heimdall. Check the USB cable, Download mode and USB permissions (udev) for Samsung. Nothing was written.
+Le téléphone n'est pas rooté, donc la partition ne peut pas être copiée. Désactivez la sauvegarde automatique pour flasher sans copie de secours.	The phone is not rooted, so the partition cannot be copied. Disable automatic backup to flash without a backup copy.
+Le téléphone passe en mode Emergency Download (Qualcomm). L'écran reste noir : c'est normal. Ce mode sert à flasher avec QFIL ou MiFlash.	The phone enters Emergency Download mode (Qualcomm). The screen stays black: this is normal. This mode is used to flash with QFIL or MiFlash.
+Le téléphone redémarre	The phone is restarting
+Le téléphone redémarre automatiquement (Heimdall)	The phone restarts automatically (Heimdall)
+Le téléphone redémarre dans Fastbootd, le mode fastboot utilisateur. Certaines opérations de flashage y sont disponibles.	The phone restarts into Fastbootd, the user fastboot mode. Some flashing operations are available there.
+Le téléphone redémarre dans le bootloader (Fastboot). Pour en sortir, maintenez le bouton Marche/Arrêt.	The phone restarts into the bootloader (Fastboot). To exit, hold the Power button.
+Le téléphone redémarre dans le menu de récupération. Utilisez les touches volume pour naviguer.	The phone restarts into the recovery menu. Use the volume keys to navigate.
+Le téléphone redémarre normalement dans Android.	The phone restarts normally into Android.
+Le téléphone reste allumé, mais son écran s'éteint	The phone stays on, but its screen turns off
+Le téléphone reste en mode Download (--no-reboot)	The phone stays in Download mode (--no-reboot)
+Le téléphone s'éteint complètement. Le débogage USB ne sera plus disponible tant qu'il n'est pas rallumé.	The phone turns off completely. USB debugging will not be available until it is turned on again.
+Le téléphone va démarrer sur l'image. Aucune partition n'est modifiée : un redémarrage normal restaure le système installé. Ne débranchez pas le câble pendant l'envoi.	The phone will boot from the image. No partition is modified: a normal restart restores the installed system. Do not unplug the cable while sending.
+Lecteur d'empreintes	Fingerprint sensor
+Lecture archive impossible : {e}	Cannot read archive: {e}
+Lecture courte dans l'archive	Short read in archive
+Lecture courte dans l'archive : {e}	Short read in archive: {e}
+Lecture de l'en-tête et calcul de l'empreinte SHA-256.	Reading header and computing SHA-256 hash.
+Lecture de l'état du bootloader…	Reading bootloader state…
+Lecture de l'état du téléphone. Patientez quelques secondes.	Reading phone state. Please wait a few seconds.
+Lecture de l'état du téléphone…	Reading phone state…
+Lecture de {partition}…	Reading {partition}…
+Lecture des applications…	Reading applications…
+Lecture des informations du téléphone…	Reading phone information…
+Lecture des informations…	Reading information…
+Lecture impossible : {e}	Read failed: {e}
+Les partitions sélectionnées du téléphone vont être remplacées (BL, AP, CP, CSC, USERDATA). Si le firmware ne correspond pas au modèle ou si le câble est débranché pendant l'écriture, le téléphone peut ne plus démarrer.	The selected phone partitions will be replaced (BL, AP, CP, CSC, USERDATA). If the firmware does not match the model or the cable is unplugged while writing, the phone may no longer boot.
+Ligne de commande du noyau	Kernel command line
+Localisation	Location
+Localisation par réseau	Network location
+Luminosité actuelle	Current brightness
+Luminosité arrière	Backlight brightness
+Luminosité maximale	Maximum brightness
+Lumière ambiante (usine)	Ambient light (factory)
+MATÉRIEL ({})	HARDWARE ({})
+Magnétomètre	Magnetometer
+Magnétomètre non calibré	Uncalibrated magnetometer
+Marque	Brand
+Matériel	Hardware
+Membres TAR	TAR members
+Miroir arrêté.	Mirror stopped.
+Miroir d'écran	Screen mirror
+Miroir d'écran arrêté.	Screen mirror stopped.
+Miroir d'écran fermé.	Screen mirror closed.
+Miroir d'écran lancé.	Screen mirror started.
+Miroir d'écran scrcpy	Screen mirror (scrcpy)
+Miroir en cours dans une fenêtre séparée…	Mirror running in a separate window…
+Mode Bootloader (Fastboot)	Bootloader mode (Fastboot)
+Mode Download (Odin / Heimdall)	Download mode (Odin / Heimdall)
+Mode Download vérifié · cible {partition}	Verified Download mode · target {partition}
+Mode Download · Heimdall	Download mode · Heimdall
+Mode Recovery · ADB actif	Recovery mode · ADB active
+Mode Rescue · ADB actif	Rescue mode · ADB active
+Mode Sideload · ADB actif	Sideload mode · ADB active
+Mode avion	Airplane mode
+Mode de récupération	Recovery mode
+Mode urgence Qualcomm (Xiaomi)	Qualcomm emergency mode (Xiaomi)
+Modes de couleur	Color modes
+Modèle	Model
+Modèle de sécurité compatible	Compatible security model
+Morte	Dead
+Mouvement significatif	Significant motion
+Multi-touch (points distincts)	Multi-touch (distinct points)
+Multi-touch (suivi des mains)	Multi-touch (hand tracking)
+N'envoie pas le son du téléphone vers le PC	Do not send phone audio to the PC
+NFC (toutes)	NFC (all)
+Natif	Native
+Ne pas vérifier la taille de l'image.	Do not check image size.
+Niveau	Level
+Niveau API (SDK)	API level (SDK)
+Nom	Name
+Nom PIT Heimdall : il est mis en majuscules automatiquement. Vérifiez la partition dans le PIT du téléphone.	Heimdall PIT name: it is automatically uppercased. Check the partition in the phone's PIT.
+Nom PIT exact (ex. BOOT, RECOVERY, VENDOR)	Exact PIT name (e.g. BOOT, RECOVERY, VENDOR)
+Nom de code	Codename
+Nom de code {} · Numéro de série {}	Codename {} · Serial number {}
+Nom de paquet invalide.	Invalid package name.
+Nom de partition (ex. recovery, vendor, boot_b)	Partition name (e.g. recovery, vendor, boot_b)
+Nom de partition invalide	Invalid partition name
+Nom du produit	Product name
+Non	No
+Non autorisé	Unauthorized
+Non en charge	Not charging
+Non nécessaire	Not needed
+Non nécessaire : le boot temporaire démarre directement	Not needed: temporary boot starts directly
+Non nécessaire : le boot temporaire n'écrit rien	Not needed: temporary boot writes nothing
+Non prête	Not ready
+Note : case PIT cochée — utilisez Flash PIT avant Start si un repartitionnement est nécessaire.	Note: PIT checkbox is checked — use Flash PIT before Start if repartitioning is needed.
+Noyau	Kernel
+Noyau / ramdisk	Kernel / ramdisk
+Numéro de build	Build number
+Numéro de série	Serial number
+Odin : terminé.	Odin: completed.
+Odin : {message}	Odin: {message}
+Odin est disponible seulement quand un port série Samsung est détecté en mode Download.	Odin is available only when a Samsung serial port is detected in Download mode.
+Odin indisponible	Odin unavailable
+Offset LZ4 invalide	Invalid LZ4 offset
+Option -d : accepte une version plus ancienne	Option -d: accepts an older version
+Option -r : met à jour sans perdre les données	Option -r: updates without losing data
+Options Heimdall	Heimdall options
+Options d'installation	Installation options
+Options du miroir	Mirror options
+Opérateur SIM	SIM carrier
+Opération à risque	Risky operation
+Orange (déverrouillé)	Orange (unlocked)
+Orientation de l'appareil	Device orientation
+Oui	Yes
+Oui · Magisk {}	Yes · Magisk {}
+Outils	Tools
+Ouverture impossible : {e}	Cannot open: {e}
+PIN requis	PIN required
+PIT enregistré : {}	PIT saved: {}
+PIT invalide (magic ou taille incorrecte)	Invalid PIT (bad magic or size)
+PIT prêt ({} partitions)	PIT ready ({} partitions)
+PIT écrit sur le téléphone	PIT written to device
+PUK requis	PUK required
+Paliers CPU	CPU steps
+Paquets tiers	Third-party packages
+Parcourir	Browse
+Partition cible	Target partition
+Partition ciblée	Targeted partition
+Partition critique bloquée	Critical partition blocked
+Partition manquante	Missing partition
+Partition personnalisée	Custom partition
+Partition refusée : {partition}	Partition refused: {partition}
+Partition unique (non A/B)	Single partition (non-A/B)
+Passage en mode bootloader	Switching to bootloader mode
+Passer en mode EDL ?	Switch to EDL mode?
+Permissif (Permissive)	Permissive
+Pilote graphique	Graphics driver
+Plage de lecture TAR invalide	Invalid TAR read range
+Plateforme	Platform
+Pleine	Full
+Port Odin	Odin port
+Port prêt	Port ready
+Port série Odin : non détecté	Odin serial port: not detected
+Port série non ouvert	Serial port not open
+Port série {path} indisponible ({e})	Serial port {path} unavailable ({e})
+Position 6 axes	6-axis position
+Pour éviter les problèmes, redémarrez le téléphone en mode Recovery (ADB actif) ou en mode Bootloader/Fastboot avant de continuer.	To avoid problems, reboot the phone into Recovery mode (ADB active) or Bootloader/Fastboot mode before continuing.
+Pression (usine)	Pressure (factory)
+Processeur, GPU & mémoire	Processor, GPU & memory
+Progression	Progress
+Propriétés système masquées : ro.boot.verifiedbootstate = {} et ro.boot.flash.locked = {} ne reflètent pas l'état réel (module de masquage actif). L'état réel est lu dans /proc/cmdline.	Hidden system properties: ro.boot.verifiedbootstate = {} and ro.boot.flash.locked = {} do not reflect the real state (hiding module active). The real state is read from /proc/cmdline.
+Présent	Present
+Présente	Present
+Prêt	Ready
+Prête	Ready
+RAM disponible	Available RAM
+RAM normale	Normal RAM
+RAM totale	Total RAM
+Rafraîchissement	Refresh rate
+Rayon de {r} px	Radius of {r} px
+Rechercher une application…	Search for an app…
+Reconnaissance d'activité	Activity recognition
+Reconnaissance faciale	Face recognition
+Redémarrage	Reboot
+Redémarrage dans le bootloader…	Rebooting to bootloader…
+Redémarrage du téléphone	Phone reboot
+Redémarrage normal du téléphone	Normal phone reboot
+Redémarrer en mode Recovery à la fin	Reboot to recovery when finished
+Redémarrer le téléphone ?	Reboot the phone?
+Redémarrer le téléphone après le flash	Reboot the phone after flashing
+Remplacer l'application	Replace app
+Repartitionnement activé (--repartition)	Repartitioning enabled (--repartition)
+Repartitionnement activé : le tableau de partitions sera réécrit. Risque élevé de brick si le PIT ne correspond pas au téléphone.	Repartitioning enabled: the partition table will be rewritten. High risk of bricking if the PIT does not match the phone.
+Repartitionner avec le fichier PIT (risque élevé).	Repartition with the PIT file (high risk).
+Reprendre après une action --no-reboot.	Resume after a --no-reboot action.
+Reprise après --no-reboot (--resume)	Resume after --no-reboot (--resume)
+Rester en mode Download après l'action.	Stay in Download mode after the action.
+Restreinte	Restricted
+Retirer de la file	Remove from queue
+Retirer l'écran « Connect phone to PC » du téléphone.	Remove the "Connect phone to PC" screen from the phone.
+Retour dans Android	Back to Android
+Rouge (échec de vérification)	Red (verification failed)
+RÉSOLUTION MAXIMALE	MAXIMUM RESOLUTION
+Réponse du téléphone illisible.	Unreadable phone response.
+Réseau	Network
+Résultat Heimdall	Heimdall result
+Résultats	Results
+Sans --no-reboot, Heimdall redémarre le téléphone après avoir fermé l'écran.	Without --no-reboot, Heimdall reboots the phone after closing the screen.
+Sans fil	Wireless
+Sans flash	No flash
+Sans son	No sound
+Santé	Health
+Sauvegarde	Backup
+Sauvegarde automatique activée	Automatic backup enabled
+Sauvegarde créée : {}	Backup created: {}
+Sauvegarde de la partition actuelle	Backup current partition
+Sauvegarde désactivée	Backup disabled
+Sauvegarde et boot	Backup and boot
+Sauvegarde et flashage	Backup and flashing
+Sauvegarde impossible : root absent	Backup impossible: no root
+Sauvegarde impossible : {e}. Le flashage est annulé et rien n'a été modifié.	Backup impossible: {e}. Flashing is cancelled and nothing was changed.
+Sauvegarde impossible en mode Download (Heimdall)	Backup impossible in Download mode (Heimdall)
+Sauvegarde impossible en mode {mode_label}	Backup impossible in {mode_label} mode
+Sauvegarde incomplète ({n} octets au lieu de {expected})	Incomplete backup ({n} bytes instead of {expected})
+Sauvegarde incomplète : le flashage est annulé et rien n'a été modifié. Vérifiez l'autorisation root (Magisk) puis réessayez.	Incomplete backup: flashing is cancelled and nothing was changed. Check root access (Magisk) and try again.
+Sauvegarde indisponible avec Heimdall : désactivez-la pour flasher.	Backup unavailable with Heimdall: disable it to flash.
+Sauvegarde inutile	Backup unnecessary
+Sauvegarder la partition actuelle	Back up the current partition
+Secteur	Sector
+Serial read failed on {} (erreur port)	Serial read failed on {} (port error)
+Serial read failed on {} (port fermé par le téléphone)	Serial read failed on {} (port closed by the phone)
+Serial write failed on {} (port déconnecté)	Serial write failed on {} (port disconnected)
+Signature 3D	3D signature
+Slot actif	Active slot
+Slot actif inattendu : {slot_now} (attendu : {})	Unexpected active slot: {slot_now} (expected: {})
+Sortie Dump PIT	Dump PIT output
+Sortie audio	Audio output
+Souris : cliquez et faites glisser directement dans la fenêtre du miroir.	Mouse: click and drag directly in the mirror window.
+Statut	Status
+Stockage	Storage
+Stockage interne	Internal storage
+Support Heimdall : non détecté	Heimdall support: not detected
+Surchauffe	Overheating
+Surtension	Overvoltage
+Système	System
+Système & sécurité	System & security
+Système ({})	System ({})
+Sécurité {}	Security {}
+Sélectionnez un ou plusieurs fichiers .apk dans la liste de gauche.	Select one or more .apk files from the list on the left.
+Sélectionnez une image .img valide (boot, recovery, vendor, etc.).	Select a valid .img image (boot, recovery, vendor, etc.).
+Sélectionnez une image valide.	Select a valid image.
+Série {}	Serial {}
+Tactile simulé	Simulated touch
+Taille	Size
+Taille compatible avec la partition	Size matches the partition
+Taille de bloc LZ4 invalide	Invalid LZ4 block size
+Taille de bloc LZ4 tronquée	Truncated LZ4 block size
+Taille de l'image différente de la partition	Image size differs from partition
+Taille de la partition non vérifiée	Partition size not verified
+Technologie	Technology
+Temps de fonctionnement	Uptime
+Température	Temperature
+Température ambiante	Ambient temperature
+Température de couleur (avant)	Color temperature (front)
+Tension	Voltage
+Tension max de charge	Max charging voltage
+Terminé	Done
+Thread de copie interrompu.	Copy thread interrupted.
+Thème clair	Light theme
+Thème sombre	Dark theme
+Toujours au-dessus	Always on top
+Tout ({})	All ({})
+Tout sélectionner	Select all
+Toutes les données de « {package} » seront supprimées : comptes, réglages et fichiers internes. Le cache est inclus. Cette action est irréversible.	All data for “{package}” will be deleted: accounts, settings and internal files. Cache is included. This action cannot be undone.
+Toutes les propriétés système	All system properties
+Traitement	Processing
+Travail en cours…	Work in progress…
+Trop froide	Too cold
+Type de build	Build type
+Téléchargements	Downloads
+Télécharger PIT	Download PIT
+Télécharger le PIT	Download the PIT
+Téléphone	Phone
+Téléphone Samsung	Samsung phone
+Téléphone Samsung détecté en mode Download par Heimdall. L'écriture se fait directement via USB ; le diagnostic Android et la sauvegarde ne sont pas disponibles dans ce mode.	Samsung phone detected in Download mode by Heimdall. Writing is done directly over USB; Android diagnostics and backup are not available in this mode.
+Téléphone Samsung en mode Download (Heimdall). Ouvrez l'onglet Flashage pour écrire une partition.	Samsung phone in Download mode (Heimdall). Open the Flashing tab to write a partition.
+Téléphone connecté en ADB	Phone connected via ADB
+Téléphone déjà en mode bootloader	Phone already in bootloader mode
+Téléphone démarré dans Android	Phone booted into Android
+Téléphone détecté en ADB	Phone detected via ADB
+Téléphone détecté en mode Download	Phone detected in Download mode
+Téléphone détecté en mode bootloader (fastboot)	Phone detected in bootloader mode (fastboot)
+Téléphone détecté en mode {}	Phone detected in {} mode
+Téléphone en mode Bootloader (Fastboot) : l'installation nécessite Android.	Phone in Bootloader (Fastboot) mode: installation requires Android.
+Téléphone en mode Bootloader (Fastboot) : la fiche technique nécessite Android.	Phone in Bootloader (Fastboot) mode: device info requires Android.
+Téléphone en mode Bootloader (Fastboot) : le miroir nécessite Android.	Phone in Bootloader (Fastboot) mode: mirroring requires Android.
+Téléphone en mode Bootloader (Fastboot) : les applications ne sont accessibles qu'une fois Android démarré.	Phone in Bootloader (Fastboot) mode: apps are only available once Android has started.
+Téléphone en mode Bootloader : actions indisponibles.	Phone in Bootloader mode: actions unavailable.
+Téléphone en mode Bootloader : le redémarrage ADB n'est pas disponible.	Phone in Bootloader mode: ADB reboot is not available.
+Téléphone en mode Download (Heimdall)	Phone in Download mode (Heimdall)
+Téléphone en mode Download (Heimdall) : actions indisponibles tant qu'Android n'est pas démarré.	Phone in Download mode (Heimdall): actions are unavailable until Android has started.
+Téléphone en mode Download (Heimdall) : l'installation nécessite Android.	Phone in Download mode (Heimdall): installation requires Android.
+Téléphone en mode Download (Heimdall) : la fiche technique nécessite Android.	Phone in Download mode (Heimdall): device info requires Android.
+Téléphone en mode Download (Heimdall) : le miroir nécessite Android.	Phone in Download mode (Heimdall): mirroring requires Android.
+Téléphone en mode Download (Heimdall) : le redémarrage ADB n'est pas disponible.	Phone in Download mode (Heimdall): ADB reboot is not available.
+Téléphone en mode Download (Heimdall) : les applications ne sont accessibles qu'une fois Android démarré.	Phone in Download mode (Heimdall): apps are only available once Android has started.
+Téléphone en mode Recovery (ADB actif) : l'installation nécessite Android.	Phone in Recovery mode (ADB active): installation requires Android.
+Téléphone en mode Recovery (ADB actif) : la fiche technique nécessite Android.	Phone in Recovery mode (ADB active): device info requires Android.
+Téléphone en mode Recovery (ADB actif) : le miroir nécessite Android.	Phone in Recovery mode (ADB active): mirroring requires Android.
+Téléphone en mode Recovery (ADB actif) : les applications ne sont accessibles qu'une fois Android démarré.	Phone in Recovery mode (ADB active): apps are only available once Android has started.
+Téléphone en mode Recovery : actions indisponibles tant qu'Android n'est pas démarré.	Phone in Recovery mode: actions are unavailable until Android has started.
+Téléphone en mode bootloader (fastboot)	Phone in bootloader mode (fastboot)
+Téléphone en mode bootloader. Ouvrez l'onglet Flashage pour flasher une image ou redémarrez dans Android.	Phone in bootloader mode. Open the Flashing tab to flash an image or reboot into Android.
+Téléphone indisponible ({})	Phone unavailable ({})
+Téléphone non connecté	Phone not connected
+Téléphone non détecté par Heimdall	Phone not detected by Heimdall
+Téléphone non détecté par fastboot après 90 s	Phone not detected by fastboot after 90 s
+Téléphonie	Telephony
+USB accessoire	USB accessory
+USB hôte (OTG)	USB host (OTG)
+Utilisateur ({})	User ({})
+Utilisé	Used
+Vecteur de rotation	Rotation vector
+Vecteur de rotation (jeu)	Game rotation vector
+Vecteur de rotation géomagnétique	Geomagnetic rotation vector
+Verrouillé	Locked
+Version Android	Android version
+Version LZ4 non supportée	Unsupported LZ4 version
+Version compatible	Compatible version
+Version de l'image non vérifiable	Unverifiable image version
+Version du noyau	Kernel version
+Version incrémentale	Build number
+Version logicielle	Software version
+Vert (officiel)	Green (official)
+Vidage du cache impossible : le téléphone n'est pas rooté et Android refuse pm clear --cache-only.	Cache clearing failed: phone is not rooted and Android refuses pm clear --cache-only.
+Vider le cache	Clear cache
+Vider le cache supprime les fichiers temporaires (root requis sur Android récent). Vider le stockage efface toutes les données de l'application : c'est irréversible. Forcer l'arrêt ferme l'application immédiatement.	Clearing cache deletes temporary files (root required on recent Android). Clearing storage erases all app data: this cannot be undone. Force stop closes the app immediately.
+Vider le stockage	Clear storage
+Vider le stockage ?	Clear storage?
+Vulkan niveau {}	Vulkan level {}
+Vérification de la partition…	Checking partition…
+Vérification du support fastboot en cours	Checking fastboot support
+Vérifie que le téléphone est visible en mode Download. Le résultat s'affiche ci-dessous.	Checks that the phone is visible in Download mode. The result appears below.
+Vérifier si Heimdall détecte le téléphone en mode Download.	Check whether Heimdall detects the phone in Download mode.
+Vérifier à nouveau scrcpy	Check scrcpy again
+Vérifiez que « {partition} » est le nom exact d'une partition de ce téléphone.	Check that “{partition}” is the exact name of a partition on this phone.
+[code de sortie {}]	[exit code {}]
+[commande arrêtée par l'utilisateur]	[command stopped by user]
+[délai dépassé après {} s]	[timed out after {} s]
+application arrêtée	app stopped
+application désinstallée	app uninstalled
+cache vidé	cache cleared
+capteur {} × {} px	sensor {} × {} px
+cliquez pour réduire	click to collapse
+cliquez pour tout afficher	click to show all
+format {} × {} mm	size {} × {} mm
+niveau API {l} ({})	API level {l} ({})
+partition unique	single partition
+produit {product}	product {product}
+produit {product} · fastboot {version}	product {product} · fastboot {version}
+réponse inconnue de Heimdall	unknown response from Heimdall
+réponse inconnue de fastboot	unknown response from fastboot
+réussi	succeeded
+slot actif {slot_now}	active slot {slot_now}
+slot actif {}	active slot {}
+stockage vidé	storage cleared
+{:.1} Mo	{:.1} MB
+{:.2} Go	{:.2} GB
+{d} j {h} h {m} min	{d} d {h} h {m} min
+{d} ppp	{d} dpi
+{e} Aucun flash n'a été effectué.	{e} No flash was performed.
+{list} Hz (actuel : {} Hz)	{list} Hz (current: {} Hz)
+{l} % · débranché	{l}% · unplugged
+{l} % · en charge	{l}% · charging
+{mode} (ADB actif)	{mode} (ADB active)
+{partition} · image compatible	{partition} · compatible image
+{partition} écrite dans la mémoire	{partition} written to memory
+{partition} écrite dans la mémoire (Heimdall)	{partition} written to memory (Heimdall)
+{title} : terminé.	{title}: completed.
+{title} : échec.	{title}: failed.
+{} ({} types HDR)	{} ({} HDR types)
+{} Ko	{} KB
+{} Mpx	{} MP
+{} cœurs	{} cores
+{} en cours…	{} in progress…
+{} impossible pour le moment. {reason}	{} unavailable for now. {reason}
+{} propriété(s) affichée(s) sur {}	{} properties shown out of {}
+{} sélectionné(s)	{} selected
+{} · ADB est actif dans ce mode.	{} · ADB is active in this mode.
+{} · Heimdall détecte le téléphone en mode Download.	{} · Heimdall detects the phone in Download mode.
+{} · fastboot est pris en charge	{} · fastboot is supported
+{} × {} ppp	{} × {} dpi
+« votre_sauvegarde.img »	“your_backup.img”
+« {partition} » contient des caractères interdits. Utilisez seulement des lettres, des chiffres et _.	“{partition}” contains forbidden characters. Use only letters, digits and _.
+« {pit_path} » n'existe pas. Choisissez un fichier .pit valide ou videz le champ.	“{pit_path}” does not exist. Choose a valid .pit file or clear the field.
+À propos	About
+À propos du téléphone	About phone
+À savoir	Good to know
+À utiliser seulement si une action précédente a laissé le téléphone en mode Download avec --no-reboot.	Use only if a previous action left the phone in Download mode with --no-reboot.
+Échec	Failure
+Échec ({}) : {first}	Failed ({}): {first}
+Échec de l'écriture : {reason}	Write failed: {reason}
+Échec de l'écriture Heimdall : {reason}	Heimdall write failed: {reason}
+Échec du boot temporaire : {reason}	Temporary boot failed: {reason}
+Échec du boot temporaire de « {} ». Aucune partition n'a été modifiée. Le téléphone reste en mode bootloader. Vérifiez que l'image est une image boot compatible (boot.img ou recovery.img).	Temporary boot of “{}” failed. No partition was modified. The phone remains in bootloader mode. Check that the image is a compatible boot image (boot.img or recovery.img).
+Échec du flashage de {partition} (image « {} »). Le téléphone reste en mode bootloader. Ne débranchez pas le câble. Pour restaurer : fastboot flash {partition} {}	Failed to flash {partition} (image “{}”). The phone remains in bootloader mode. Do not unplug the cable. To restore: fastboot flash {partition} {}
+Échec du flashage de {partition} avec Heimdall (image « {} »). Le téléphone reste en mode Download. Ne débranchez pas le câble. Vérifiez que « {partition} » est un nom de partition PIT valide et que l'image correspond.	Failed to flash {partition} with Heimdall (image “{}”). The phone remains in Download mode. Do not unplug the cable. Check that “{partition}” is a valid PIT partition name and that the image matches.
+Échec {} : {}	Failed {}: {}
+Écran	Screen
+Écran PC fermé.	PC screen closed.
+Écran du téléphone éteint	Phone screen off
+Écran paysage	Landscape screen
+Écran portrait	Portrait screen
+Écran tactile	Touchscreen
+Écrire sur la carte SD insérée.	Write to inserted SD card.
+Écrire une image remplace le contenu de la partition choisie. Une image inadaptée ou une coupure USB pendant l'écriture peut empêcher le téléphone de démarrer. Le bootloader doit être déverrouillé.	Writing an image replaces the content of the selected partition. A wrong image or a USB disconnect during writing can prevent the phone from booting. The bootloader must be unlocked.
+Écrire une partition PIT (et plus) avec Heimdall.	Write a PIT partition (and more) with Heimdall.
+Écriture PIT impossible : {e}	Cannot write PIT: {e}
+Écriture de l'image	Writing image
+Écriture de l'image avec Heimdall	Writing image with Heimdall
+Écriture de {partition} avec Heimdall…	Writing {partition} with Heimdall…
+Écriture de {partition}…	Writing {partition}…
+Écriture impossible : {e}	Cannot write: {e}
+État au démarrage : {state}.	Boot state: {state}.
+État au démarrage : {}. Déverrouillez le bootloader avant de flasher (le déverrouillage efface toutes les données).	Boot state: {}. Unlock the bootloader before flashing (unlocking erases all data).
+État de la SIM	SIM status
+État du bootloader inconnu	Unknown bootloader state
+État réel au démarrage : {state}. Les propriétés système sont masquées par un module (ro.boot.verifiedbootstate = {}, ro.boot.flash.locked = {}).	Actual boot state: {state}. System properties are masked by a module (ro.boot.verifiedbootstate = {}, ro.boot.flash.locked = {}).
+Éteindre	Power off
+Éteindre le téléphone ?	Power off the phone?
+Éteint	Off
+échec	failed
+Fermer	Close
+Choisissez la langue d'affichage de l'application.	Choose the display language of the application.
+adb ne répond pas (délai dépassé).	adb is not responding (timed out).
+adb a échoué (code {}).	adb failed (code {}).
+Fastboot utilisateur (userspace)	Fastboot userspace (fastbootd)
+fastboot n'est pas installé ou ne répond pas sur ce PC.{}	fastboot is not installed or does not respond on this PC.{}
+Fastboot non supporté par cet appareil	Fastboot not supported by this device
+Heimdall ne permet pas de démarrer une image temporairement. Choisissez l'action Flasher. Aucune écriture n'a été effectuée.	Heimdall cannot temporarily boot an image. Choose the Flash action. No data was written.
+No selected tar members matched PIT	No selected tar members matched the PIT
+adb introuvable ou en erreur	adb not found or failed
+scrcpy n'est pas installé sur ce PC. Installez le paquet « scrcpy » de votre distribution (ex. sudo pacman -S scrcpy, sudo apt install scrcpy, sudo dnf install scrcpy), puis cliquez sur vérifier.	scrcpy is not installed on this PC. Install the “scrcpy” package from your distribution (e.g. sudo pacman -S scrcpy, sudo apt install scrcpy, sudo dnf install scrcpy), then click check.
+Heimdall indisponible	Heimdall unavailable
+Exécutez une commande adb shell sur l'appareil sélectionné.\nExemples : getprop ro.product.model, pm list packages -3, df -h /data	Run an adb shell command on the selected device.\nExamples: getprop ro.product.model, pm list packages -3, df -h /data

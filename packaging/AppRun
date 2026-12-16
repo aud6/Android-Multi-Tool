@@ -1,0 +1,10 @@
+#!/bin/sh
+APPDIR="${APPDIR:-$(dirname "$(readlink -f "$0")")}"
+export APPDIR
+export PATH="$APPDIR/usr/bin:$PATH"
+export ADB="$APPDIR/usr/bin/adb"
+export FASTBOOT="$APPDIR/usr/bin/fastboot"
+export HEIMDALL="$APPDIR/usr/bin/heimdall"
+export SCRCPY="$APPDIR/usr/bin/scrcpy"
+export SCRCPY_SERVER_PATH="$APPDIR/usr/share/scrcpy/scrcpy-server"
+exec "$APPDIR/usr/bin/multitool" "$@"
